@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="20e16e1f-a016-4864-a274-22761842eb48">
+  <producedTypes>
+    <selectionType typeId="cb620cf8-6e39-4956-9a23-0e8dcd7bbb64" valueTypeId="c347cea6-da15-4c10-8449-4ca32221c0bd"/>
+    <listType typeId="451bfee5-7bdd-4e47-b632-e2314b030d8b" valueTypeId="4e62039e-ba76-447d-9f06-e75dd469bace"/>
+    <managerType typeId="b916f1a2-ebd4-4477-9a61-7060e1cf940a" valueTypeId="1cf31034-8eb8-457c-8a51-1eb4d5755c1b"/>
+    <recordSetType typeId="f178bb40-3942-4ea4-b9f1-92bda182e680" valueTypeId="35eb826f-6fc7-4627-a1ae-b6c0baab6242"/>
+    <recordKeyType typeId="649e7754-2a04-4f67-993e-5a1a1a58a9b7" valueTypeId="091d9c89-f4aa-4589-933b-9004de43c0b7"/>
+    <recordType typeId="abf47756-e90d-4151-9318-06af054ba582" valueTypeId="becaa4ff-736d-405c-95f9-290e106fa364"/>
+    <recordManagerType typeId="a74ca8d5-eaf8-4c7d-b920-04b6a08ef3e5" valueTypeId="eeea00f8-23ce-4128-97d8-539210fa2c63"/>
+  </producedTypes>
+  <name>ХарактеристикиОбъектовДляФедеральныхМедрегистров</name>
+  <synonym>
+    <key>ru</key>
+    <value>Характеристики объектов для федеральных медрегистров</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <defaultListForm>InformationRegister.ХарактеристикиОбъектовДляФедеральныхМедрегистров.Form.ФормаСписка</defaultListForm>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="75321602-07eb-4552-ace9-95208c25e686">
+    <name>Характеристика</name>
+    <synonym>
+      <key>ru</key>
+      <value>Характеристика</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ЭлементыКлассификаторовФедеральныхМедрегистров</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <choiceFoldersAndItems>FoldersAndItems</choiceFoldersAndItems>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="838de679-1a56-4def-a545-0582430d7681">
+    <name>Объект</name>
+    <synonym>
+      <key>ru</key>
+      <value>Объект</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.УченыеСтепени</types>
+      <types>EnumRef.ВидыПрофессиональнойПодготовки</types>
+      <types>CatalogRef.Должности</types>
+      <types>CatalogRef.ПрофессиональныеСтандарты</types>
+      <types>EnumRef.СостоянияСотрудника</types>
+      <types>EnumRef.ОтношениеКВоинскойОбязанности</types>
+      <types>CatalogRef.КлассификаторСпециальностейПоОбразованию</types>
+      <types>CatalogRef.ПодразделенияОрганизаций</types>
+      <types>CatalogRef.ОтраслиНауки</types>
+      <types>CatalogRef.ШтатноеРасписание</types>
+      <types>CatalogRef.Награды</types>
+      <types>ChartOfCalculationTypesRef.Начисления</types>
+      <types>CatalogRef.РазрядыКатегорииДолжностей</types>
+      <types>CatalogRef.ОснованияУвольнения</types>
+      <types>CatalogRef.СтраныМира</types>
+      <types>ChartOfCalculationTypesRef.Удержания</types>
+      <types>EnumRef.КатегорииДолжностейДляСтатистическогоУчета</types>
+      <types>CatalogRef.ВидыДокументовФизическихЛиц</types>
+      <types>CatalogRef.ВидыПроцедурАккредитацииСпециалистов</types>
+      <types>CatalogRef.Организации</types>
+      <types>CatalogRef.ОбразованиеФизическихЛиц</types>
+      <types>CatalogRef.ВидыОбразованияФизическихЛиц</types>
+      <types>EnumRef.ВидыКадровыхСобытий</types>
+      <types>EnumRef.ВидыЗанятости</types>
+      <types>CatalogRef.УчебныеЗаведения</types>
+      <types>CatalogRef.СостояниеВБраке</types>
+      <types>CatalogRef.ВидыКонтактнойИнформации</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="6107b965-5944-4c50-aaef-2eb1c88df161">
+    <name>Классификатор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Классификатор</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.КлассификаторыФедеральныхМедрегистров</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="319d7d58-d2f2-4bce-bcb4-25089d26dd43">
+    <name>РедактированиеХарактеристикОбъекта</name>
+    <synonym>
+      <key>ru</key>
+      <value>Редактирование характеристик объекта</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="21d58f06-1884-4f90-bf36-77f44ee4ab32">
+    <name>КлассификацияОбъектовДляФедеральныхМедрегистров</name>
+    <synonym>
+      <key>ru</key>
+      <value>Классификация объектов для федеральных медрегистров</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="2862dc3a-2e1b-4473-9bbe-f8a4cb8b1cf4">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <commands uuid="45c0c986-ce8e-4df4-a6d0-c9fab89e8aac">
+    <name>УстановитьХарактеристикиОбъектаДляФедеральныхМедрегистров</name>
+    <synonym>
+      <key>ru</key>
+      <value>Характеристики объекта для федеральных медрегистров</value>
+    </synonym>
+    <group>FormCommandBarImportant</group>
+    <commandParameterType>
+      <types>CatalogRef.УченыеСтепени</types>
+      <types>CatalogRef.Должности</types>
+      <types>CatalogRef.КлассификаторСпециальностейПоОбразованию</types>
+      <types>CatalogRef.ПодразделенияОрганизаций</types>
+      <types>CatalogRef.ОтраслиНауки</types>
+      <types>CatalogRef.ШтатноеРасписание</types>
+      <types>CatalogRef.Награды</types>
+      <types>CatalogRef.РазрядыКатегорииДолжностей</types>
+      <types>CatalogRef.ОснованияУвольнения</types>
+      <types>CatalogRef.СтраныМира</types>
+      <types>CatalogRef.ВидыДокументовФизическихЛиц</types>
+      <types>CatalogRef.Организации</types>
+      <types>CatalogRef.ОбразованиеФизическихЛиц</types>
+      <types>CatalogRef.ВидыОбразованияФизическихЛиц</types>
+      <types>CatalogRef.УчебныеЗаведения</types>
+      <types>CatalogRef.СостояниеВБраке</types>
+    </commandParameterType>
+    <representation>Picture</representation>
+    <toolTip>
+      <key>ru</key>
+      <value>Открыть характеристики объекта для федеральных медицинских регистров</value>
+    </toolTip>
+    <picture xsi:type="core:PictureRef">
+      <picture>CommonPicture.ФедеральныеМедрегистры</picture>
+    </picture>
+  </commands>
+  <commands uuid="731e922d-3f58-4fab-8f72-dd4c84b91524">
+    <name>КлассифицироватьОбъектыДляФедеральныхМедрегистров</name>
+    <synonym>
+      <key>ru</key>
+      <value>Классифицировать объекты для мед. регистров</value>
+    </synonym>
+    <group>ActionsPanelTools</group>
+    <commandParameterType/>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:InformationRegister>

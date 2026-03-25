@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="06406f24-81a3-4aef-858a-6ad1f24e70e5">
+  <name>Классификаторы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Классификаторы</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Catalog.СтраныМира</content>
+  <content>Catalog.УченыеСтепени</content>
+  <content>Catalog.ОснованияУвольнения</content>
+  <content>Catalog.Валюты</content>
+  <content>DataProcessor.РедактированиеЗаконодательныхЗначений</content>
+  <content>Catalog.ПрофессиональныеСтандарты</content>
+  <content>Catalog.ВидыДокументовФизическихЛиц</content>
+  <content>Catalog.ОсобыеУсловияТрудаДляСЗВКПФР</content>
+  <content>Catalog.ВидыОбразованияФизическихЛиц</content>
+  <content>Catalog.КлассификаторСпециальностейПоОбразованию</content>
+  <content>Catalog.ЯзыкиНародовМира</content>
+  <content>Catalog.ВидыИспользованияРабочегоВремени</content>
+  <content>Catalog.ПрофессииРабочих</content>
+  <content>Catalog.УченыеЗвания</content>
+  <content>Catalog.СостояниеВБраке</content>
+  <content>Catalog.ОснованияУвольненияПользовательские</content>
+  <content>Catalog.СтепениЗнанияЯзыка</content>
+  <content>Catalog.СтепениРодстваФизическихЛиц</content>
+  <content>Catalog.ТрудовыеФункции</content>
+  <content>Catalog.Награды</content>
+  <content>Catalog.ВидыСправок</content>
+  <content>Catalog.КлассификаторыМедРегистра</content>
+  <content>Catalog.КлассификаторБанков</content>
+  <content>Catalog.ОтраслиНауки</content>
+  <content>Catalog.КлассификаторЗанятий</content>
+  <content>Catalog.КлассификаторыФедеральныхМедрегистров</content>
+  <content>Catalog.ОснованияПриостановленияТрудовыхДоговоровКонтрактов</content>
+  <content>Catalog.ПричиныУвольненияПФР</content>
+  <parentSubsystem>Subsystem.Настройка</parentSubsystem>
+</mdclass:Subsystem>

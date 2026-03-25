@@ -1,0 +1,5363 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4062674a-4a81-494d-82bc-4984cd7c7903">
+  <producedTypes>
+    <objectType typeId="db719ff3-91c0-4d23-8d18-afa5fc3221cf" valueTypeId="1b87e869-2347-4964-b9e8-ff93eca2444f"/>
+    <refType typeId="f6b1de62-9422-4ed0-8d1c-7a9ec4ab1ffe" valueTypeId="323205dc-757e-4135-b06d-d53b33a06a73"/>
+    <selectionType typeId="b1ee6d3e-76e5-418b-a48c-16b6e63a54c7" valueTypeId="69c3e919-1f11-432e-aa88-b6e7f84d1478"/>
+    <listType typeId="c1afec59-cdf1-4fb3-bfc2-9fd8a1ff32d6" valueTypeId="023002fa-6793-4fb0-8db4-180a81794dfc"/>
+    <managerType typeId="d6212e33-a4c3-4be1-ab62-ce29d9f78ada" valueTypeId="6154d83c-c2b9-4489-9654-6b5582d382b3"/>
+  </producedTypes>
+  <name>ИдентификаторыОбъектовМетаданных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Идентификаторы объектов метаданных</value>
+  </synonym>
+  <comment>АПК:304 - №697.1.2 Обновление предопределенных данных вместо Авто требуется установить Не обновлять автоматически, так как предопределенные элементы сопоставляются с данными программно</comment>
+  <inputByString>Catalog.ИдентификаторыОбъектовМетаданных.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>PredefinedDataName</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Predefined</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <toolTip>
+      <key>ru</key>
+      <value>Ссылка на объект метаданных в информационной базе</value>
+    </toolTip>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>DeletionMark</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>IsFolder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Owner</name>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Parent</name>
+    <synonym>
+      <key>ru</key>
+      <value>Группа объектов</value>
+    </synonym>
+    <toolTip>
+      <key>ru</key>
+      <value>Группа объектов метаданных.</value>
+    </toolTip>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:ReferenceValue">
+      <value>Catalog.ИдентификаторыОбъектовМетаданных.EmptyRef</value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Description</name>
+    <synonym>
+      <key>ru</key>
+      <value>Представление</value>
+    </synonym>
+    <toolTip>
+      <key>ru</key>
+      <value>Сохраняемое представление идентификатора объекта метаданных</value>
+    </toolTip>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Code</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <createOnInput>Use</createOnInput>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Идентификатор объекта метаданных</value>
+  </objectPresentation>
+  <explanation>
+    <key>ru</key>
+    <value>Идентификаторы объектов метаданных для использования в информационной базе.</value>
+  </explanation>
+  <hierarchical>true</hierarchical>
+  <hierarchyType>HierarchyOfItems</hierarchyType>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="11f4f8a3-e2c3-4d4f-b7e2-a0bfaa1f0194">
+      <name>РегистрСведенийНастройкиВариантовОтчетов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="9f48c326-12f8-4b88-a79b-bdb9afebcdb5">
+      <name>РегистрСведенийДанныеБизнесПроцессов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="eca991f5-cbc7-4eaf-b7e9-04e65369c25c">
+      <name>РегистрСведенийДополнительныеСведения</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="be5c1ebb-eafe-4294-aa88-91b181f4e9de">
+      <name>РегистрСведенийИсполнителиЗадач</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="59edb0b6-aebb-4b30-99fd-60134db1affb">
+      <name>РегистрСведенийНапоминанияПользователя</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c785f5be-7123-4332-871f-7d8855444a6b">
+      <name>РегистрСведенийИсторияРегистрацийВОрганеПФР</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="27562823-83dd-473a-8437-f88740e9ad6e">
+      <name>РегистрСведенийФайлыСведенийСпецоператоры</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="3f29a39c-c8f3-4237-8514-0a806b99cc11">
+      <name>РегистрНакопленияПособияПоУходуЗаРебенком</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="28394bf9-37d0-4459-931e-1f82a5e81296">
+      <name>РегистрСведенийИсторияРегистрацийВНалоговомОргане</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="bac859ef-24ad-4204-a592-d99dff6afd0c">
+      <name>РегистрНакопленияСведенияОДоходахНДФЛ</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7dc0716f-8ee4-489b-ba1c-181e0dea393b">
+      <name>РегистрСведенийФИОФизическихЛиц</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="8faf2ef4-775e-4fc3-b0ed-532b49338146">
+      <name>РегистрСведенийВложенияНеформализованныхДокументов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f86cb627-1e81-4a74-83c4-87d406a056e7">
+      <name>РегистрНакопленияАвансовыеПлатежиИностранцевПоНДФЛ</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="e36323f0-48ca-44ab-94b2-8624f2adfc3e">
+      <name>РегистрСведенийТекущиеКадровыеДанныеСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="183b907d-1302-4aff-b180-6fe38404613b">
+      <name>РегистрСведенийСтатусыЗастрахованныхФизическихЛиц</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="ae494ba8-c547-4858-9d44-a8d7187f1e20">
+      <name>РегистрСведенийДоходыПредыдущегоМестаРаботыНДФЛ</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c4590a7a-9d84-4ed2-890f-75e2bfbad059">
+      <name>РегистрСведенийОплатаВедомостейНаВыплатуЗарплаты</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="dfe61bba-fa8e-4341-b1c0-2fa98b657700">
+      <name>РегистрСведенийНастройкиУчетаСтраховыхВзносов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="becaaa7f-5f8b-4a68-9e22-9c35ad82f7e2">
+      <name>РегистрСведенийНастройкиИнтеграцииСоСпринтером</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="6c1985a7-baf7-47e0-8c28-5d0c49f07985">
+      <name>РегистрСведенийКадроваяИсторияСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="0c529ee7-d2d7-4bf0-8347-8ef5a8ed1697">
+      <name>РегистрСведенийБухучетЗарплатыОрганизаций</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c679494a-0f27-4660-86f6-c0a5655f5a48">
+      <name>РегистрСведенийЖурналОтправокВКонтролирующиеОрганы</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="19f54352-4620-488d-ba0f-a20812b8eb7b">
+      <name>РегистрСведенийСведенияОбИнвалидностиФизическихЛиц</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="769119c1-ffb3-4971-abe2-d943cd077ff0">
+      <name>РегистрСведенийЗарплатаКадрыДолиСписанияКосвенныхРасходов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="99c23e76-bda8-4087-9da2-271ef156660a">
+      <name>РегистрНакопленияЗарплатаКВыплате</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="80038da0-8c61-46eb-a982-557b192377d8">
+      <name>РегистрСведенийТекущаяТарифнаяСтавкаСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="00c71a65-7e5c-4621-93f0-7b1a14098a34">
+      <name>РегистрНакопленияИмущественныеВычетыНДФЛ</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="dce58677-2c45-4111-a330-ad02211ab1a9">
+      <name>РегистрСведенийФайлыСведенийРОКИ</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="8a8e2c2c-7b39-424f-9767-60595e687253">
+      <name>РегистрСведенийКадроваяИсторияСотрудниковИнтервальный</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="27a47fdf-2a05-4bc4-874c-413faded2ce2">
+      <name>РегистрСведенийСтавкаВзносаНаСтрахованиеОтНесчастныхСлучаев</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7628886e-3502-4f29-bacf-9330db02d625">
+      <name>РегистрСведенийНастройкиОбменаФСС</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="9524be9c-fb1c-4bf5-a34b-cf5b141178ae">
+      <name>РегистрСведенийСтандартныеВычетыПоНДФЛВторичный</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="2da4763a-541f-47da-84ac-6c97d00258aa">
+      <name>РегистрСведенийСостоянияДокументовЗачисленияЗарплаты</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="37420fe0-109f-4db9-991c-bbadc1b4a238">
+      <name>РегистрНакопленияПособияПоСоциальномуСтрахованию</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="b906a364-18ea-4e12-8284-99b5d2473264">
+      <name>РегистрСведенийСостоянияДокументовОткрытияЛицевыхСчетов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="9044112f-2c12-46d9-9fb8-a3f5ede6306d">
+      <name>РегистрСведенийРасчетРезерваОтпусков</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="97b24f57-60cb-45de-963c-a0d3ced10409">
+      <name>РегистрСведенийПлановыеНачисления</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="1c730799-1c81-477a-9c4b-80475966c699">
+      <name>РегистрСведенийПодразделенияЗаПределамиРФ</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="9ec94772-cf7b-4beb-953b-8b6259eb0cfb">
+      <name>РегистрСведенийПлановыеАвансыИнтервальный</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="db7c8a81-1e88-4559-9017-9a44f8d12848">
+      <name>РегистрСведенийСобытияКалендаряБухгалтера</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="50f0e604-ecad-451c-8cd7-a7a713a9e5a6">
+      <name>РегистрСведенийОсновныеСотрудникиФизическихЛиц</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="277036eb-8c47-47e1-90f9-d5034791a0f0">
+      <name>РегистрНакопленияИсчисленныеСтраховыеВзносы</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="93e3f93b-0dd7-4f10-860c-f30a01e7951c">
+      <name>РегистрНакопленияРасчетыСФондамиПоСтраховымВзносам</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="dcd17d24-8550-4024-902e-c01e8b20e22b">
+      <name>РегистрСведенийПлановыеУдержания</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f62cf6a9-75c7-41a0-bcaa-e593f4e977fe">
+      <name>РегистрСведенийУсловияУдержанияПоИсполнительномуДокументу</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="5eae1434-23ff-48f6-b4ec-d950ffebb55f">
+      <name>РегистрНакопленияСтраховыеВзносыПереданныеВПФР</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="a99d2736-1e27-4080-a40c-402db4ca4f5d">
+      <name>РегистрСведенийНумераторПачекПФР</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="995eafb5-9db0-4d85-a884-b7de738d7ae3">
+      <name>РегистрСведенийСведенияОВзносахВПФР</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="b90447ee-e969-4a56-9e66-9ba5abf03d4c">
+      <name>РегистрНакопленияВзаиморасчетыСДепонентами</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="95f11307-8aef-432e-8266-30cdacb99b9c">
+      <name>РегистрНакопленияСведенияОДоходахСтраховыеВзносы</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="589aea91-07dd-494b-9ed1-58c5bf9322e6">
+      <name>РегистрСведенийСвойстваТранспортныхСообщений</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="aae81620-5297-4354-8d2c-68a43c2031e3">
+      <name>РегистрСведенийНастройкиРасчетаРезервовОтпусков</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="78107ddd-7f06-461d-a007-42a63ae95600">
+      <name>РегистрСведенийСтатусФизическихЛицКакНалогоплательщиковНДФЛ</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="41752e45-f92e-4e2b-9e41-992bc1142b37">
+      <name>РегистрСведенийСтатусыОтправки</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="b21a7c19-fd9c-4825-924b-edd4d2921fad">
+      <name>РегистрСведенийСтандартныеВычетыФизическихЛицНДФЛ</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="982fad77-5925-41a3-b06c-8ffbdc2453cd">
+      <name>РегистрНакопленияВзаиморасчетыССотрудниками</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="0627c0a6-1251-437b-ab41-45a5378bfbb9">
+      <name>РегистрСведенийОтветыНаЗапросыИОС</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="970333e7-0ef4-4140-901f-139839dd8163">
+      <name>РегистрНакопленияПредоставленныеСтандартныеИСоциальныеВычетыНДФЛ</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="d695c153-20be-48b9-8591-a14f925caea2">
+      <name>РегистрСведенийТерриториальныеУсловияПФР</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="09304efb-9831-4107-9fed-ba6f06e33585">
+      <name>РегистрСведенийСчетчикиВыгрузок</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="fde5a016-3d2e-4ad6-9984-fe6c25c852a0">
+      <name>РегистрСведенийПлановыеАвансы</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="d42c46d4-72e8-4afa-96fe-9b1dbc08e351">
+      <name>РегистрСведенийОтложенноеОткрытиеЛицевыхСчетовСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="b36f9473-a62e-4068-888f-441850de7e6c">
+      <name>РегистрСведенийГражданствоФизическихЛиц</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="417f94a6-8ac6-4fe6-8516-2561f5a2598f">
+      <name>РегистрСведенийАрхивДанныхРегламентированнойОтчетности</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="2b3aa057-37af-4d60-9b93-0f5c09fe0ddc">
+      <name>РегистрНакопленияОценочныеОбязательства</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="34e4bd9d-78c9-4d5a-8473-0133be415ae8">
+      <name>РегистрНакопленияОценочныеОбязательстваПоСотрудникам</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="fa597496-5f7a-4f0f-a4bc-885234cb9274">
+      <name>РегистрСведенийФайлыДокументовРеализацииПолномочийНалоговыхОрганов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="adebbcdd-c548-4b8c-889d-629abd4b350e">
+      <name>РегистрНакопленияРасчетыНалоговыхАгентовСБюджетомПоНДФЛ</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="69312333-3990-48c2-b434-e33634b822ce">
+      <name>РегистрНакопленияНачисленияУдержанияПоСотрудникам</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="a2245e66-9bf9-4139-9214-199c2ed7ac63">
+      <name>РегистрСведенийЛицевыеСчетаСотрудниковПоЗарплатнымПроектам</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="76c548fe-d6d3-4f5c-89bd-7a41aa020a26">
+      <name>РегистрСведенийИсторияРегистрацийВНалоговомОрганеВторичный</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="a01c664f-0ad5-474e-b635-8836d1b1ab1c">
+      <name>РегистрСведенийВидыЗанятостиСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="ad665f3d-de7d-43df-b600-1144ca76e409">
+      <name>РегистрСведенийВидыЗанятостиСотрудниковИнтервальный</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="17100a84-91c4-430a-b324-948fcfff52e1">
+      <name>РегистрСведенийЖурналОтчетовСтатусы</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="a761d3d7-00c4-4d83-9329-f60f34f053f1">
+      <name>РегистрНакопленияУплатаНДФЛНалоговымиАгентамиКРаспределению</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="470654f0-dd10-425e-be1d-03c7a63c5e66">
+      <name>РегистрНакопленияСтраховыеВзносыПоФизическимЛицам</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="71615dfb-78cb-4758-8ce8-04f425c72b6f">
+      <name>РегистрСведенийСтандартныеВычетыНаДетейНДФЛ</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="a9e0856d-63f4-4509-b086-a2ac04c10c36">
+      <name>РегистрСведенийПрименениеСтандартныхВычетовПоНДФЛ</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="9f86e436-e48d-48a0-bc07-1ace34187460">
+      <name>РегистрСведенийПрименениеСтандартныхВычетовПоНДФЛВторичный</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="2b768958-f432-4494-98e7-78c277a318ad">
+      <name>РегистрСведенийНастройкиОбменаФСРАР</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="4c88cbe2-6f1e-4c58-8606-675bd8dffe8e">
+      <name>РегистрСведенийТранспортныеКонтейнеры</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="fd87baae-5143-4b30-aa71-bf2b529da553">
+      <name>РегистрНакопленияРасчетыНалогоплательщиковСБюджетомПоНДФЛ</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="132af042-f7c4-44b8-a309-fb7f25803f09">
+      <name>РегистрНакопленияБухгалтерскиеВзаиморасчетыССотрудниками</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="bf1989a9-ea10-42fd-a8f7-b077feec0541">
+      <name>РегистрСведенийДокументыПоТребованиюФНС</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="ca1ed58d-9a81-4cba-8b66-48ad369d8520">
+      <name>РегистрСведенийСтатусФизическихЛицКакНалогоплательщиковНДФЛВторичный</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="0cdc9656-43ed-4df4-93b4-2663df73b98d">
+      <name>РегистрСведенийЖурналНовыхСобытий</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="78355f66-0d26-4f47-a435-94dc7a7a889f">
+      <name>РегистрНакопленияОтработанноеВремяПоСотрудникам</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="a3616abf-f12b-4f99-a3f8-9d6665366fb4">
+      <name>РегистрСведенийНастройкиОбменаРПН</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="a95a42a6-86eb-430a-a843-9f1ed823246b">
+      <name>РегистрСведенийОтражениеВРегламентированномУчетеНастройкиОрганизаций</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="70566b9d-7263-4eaa-b169-c18523001fd3">
+      <name>РегистрСведенийНастройкиЗарплатаКадры</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="1a6bb61f-f480-444d-bb88-83da0a18daea">
+      <name>РегистрСведенийНастройкиОбменаФТС</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="4e3a6109-ae96-4cfa-b6b4-981d32bdcf11">
+      <name>РегистрСведенийПроцентЕНВДДляУчетаЗатратНаЗарплату</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="b2e3b3b1-3450-4e31-9c7d-3177465fa4c7">
+      <name>РегистрНакопленияЗарплатаКВыплатеАвансом</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="70d62331-036a-4f1a-9a79-cf5da74615d6">
+      <name>РегистрСведенийОтветыНаЗапросыВыпискиИзЕГРЮЛ_ЕГРИП</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="2fcf1f01-7306-46b5-9017-3361eeb0f801">
+      <name>РегистрСведенийОтветыНаЗапросыИОН</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="31befbe3-38e4-486d-8676-1a789cf7bbfc">
+      <name>РегистрСведенийХранилищеЭлектронныхПредставленийРегламентированныхОтчетов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="73ceee30-7dd7-4303-a7c4-37747db7c52a">
+      <name>РегистрСведенийСодержимоеТранспортныхКонтейнеров</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="0322b88f-231a-4497-98f8-bc3afcf139f4">
+      <name>РегистрСведенийПользователиУчетныхЗаписейДокументооборота</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c36902b8-0e9d-4fae-8d81-307cc4002431">
+      <name>РегистрСведенийНастройкиИспользованияСтраховыхВзносовПоКлассамУсловийТруда</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="dbc3c056-a9c1-42a8-b243-739f718dd42a">
+      <name>РегистрСведенийДокументыФизическихЛиц</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="664b5ce8-ca4b-4a89-b28a-fb0b0179f380">
+      <name>РегистрСведенийПлановыеНачисленияИнтервальный</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="101b3df6-5d27-4bb4-ae3a-edfe02785a53">
+      <name>РегистрСведенийВременноПребывающиеПринятыеПоДолгосрочнымДоговорам</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="66e5b672-a2b6-428f-83cc-3a1674a272c5">
+      <name>РегистрСведенийОснованияПолномочийОтветственныхЛиц</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="82800eff-4d8c-4e19-a063-9978c12999ab">
+      <name>РегистрСведенийСубъектыДляСкрытияПерсональныхДанных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7fbb324d-b98f-4d89-a19f-06dd6f8e7724">
+      <name>РегистрСведенийСогласияНаОбработкуПерсональныхДанных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="feafbeba-7183-4a25-92be-87624fb8347c">
+      <name>РегистрНакопленияНДФЛПеречисленный</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="a788cdc0-b4ca-4a8d-8183-ba9450f20b63">
+      <name>РегистрНакопленияНДФЛКПеречислению</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="6ff45bf3-e8bc-4704-b3f4-d95fbe06ec64">
+      <name>РегистрСведенийСведенияОбЭЛН</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="b6e81ed4-a509-4728-bf64-9e9565525d05">
+      <name>РегистрСведенийВычетыПредыдущегоМестаРаботыНДФЛ</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7d105560-1bd9-4aef-a309-db1d3b0e7b71">
+      <name>РегистрСведенийАдресныеОбъекты</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="a43f3c43-54fe-4274-98c5-b8d43734ae2a">
+      <name>РегистрСведенийБезопасноеХранилищеДанных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="77101689-79f2-4dc9-8af2-23f782ce282b">
+      <name>РегистрСведенийБезопасноеХранилищеДанныхОбластейДанных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="5831666b-9333-4fc7-840f-3fe6707f3bfb">
+      <name>РегистрСведенийБлокировкиСеансовОбластейДанных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="acb48078-bf94-455e-93b1-f5988ae4750f">
+      <name>РегистрСведенийБуферОперацийСтатистики</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="56a898dc-d286-4a4a-8060-9f78fbe73680">
+      <name>РегистрСведенийВерсииКлассификаторов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="2c0340b3-0a76-49ec-b003-c3f37bc1aefa">
+      <name>РегистрСведенийВерсииКлассификаторовОбластейДанных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="420e2757-4980-4f23-8778-fdc39203f437">
+      <name>РегистрСведенийВерсииОбъектов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="0b67eba7-4c4f-441c-9c62-a1c13b8a3e25">
+      <name>РегистрСведенийВерсииПодсистем</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="bc681fb3-e6ae-434d-a3e5-3269293833d1">
+      <name>РегистрСведенийВерсииПодсистемОбластейДанных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="58267263-b695-410d-bdaa-c56a5dec670c">
+      <name>РегистрСведенийГруппыЗначенийДоступа</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="5e56a7b9-7e7e-4356-9686-cc4b84880d39">
+      <name>РегистрСведенийДампыПлатформы</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="2206c4fc-3a73-45e0-8141-dd564b04c72b">
+      <name>РегистрСведенийДанныеОбработанныеВЦентральномУзлеРИБ</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="2b3c8438-f1c7-4696-ab1b-e174f2cf77b1">
+      <name>РегистрСведенийДанныеОбъектовДляРегистрацииВОбменах</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="2b4e57d4-18b6-462c-8929-aebce523703c">
+      <name>РегистрСведенийДанныеПроизводственногоКалендаря</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="4efbd7e6-54d3-4794-930a-18e4c23f2914">
+      <name>РегистрСведенийДатыЗапретаИзменения</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="bd61ad0a-25f7-42a7-8b92-92d0f6f4ef22">
+      <name>РегистрСведенийДомаЗданияСтроения</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="773e89bd-a0af-42d4-9bb9-df645081f0bd">
+      <name>РегистрСведенийДополнительныеАдресныеСведения</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="ce66072f-c372-47e5-810d-9cbea8d27ac4">
+      <name>РегистрСведенийЗависимостиПравДоступа</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f2da7109-0288-4403-8529-cba9efac89c3">
+      <name>РегистрСведенийЗагруженныеВерсииАдресныхСведений</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="5e9da50d-aee3-421d-805f-db8b13c1df4d">
+      <name>РегистрСведенийЗамерыВремени</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="75cc2cd2-dec6-4ca1-8b73-368d2df8bb7b">
+      <name>РегистрСведенийЗамерыВремениТехнологические</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="de1a069b-de3b-4109-9d89-babf96445457">
+      <name>РегистрСведенийЗамерыКомментарииСтатистики</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="6f6bbc69-af8b-45b4-9636-aaeb864501c3">
+      <name>РегистрСведенийЗамерыОбластиСтатистики</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="dfaa276a-6e4c-47cb-bcea-dc8a941981da">
+      <name>РегистрСведенийЗамерыОперацииСтатистики</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7eb51fbb-30e1-4b14-879b-878235f618b3">
+      <name>РегистрСведенийЗамерыСтатистики</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="e71e6dca-4776-4478-987b-2b8fc39a0691">
+      <name>РегистрСведенийЗапросыРазрешенийНаИспользованиеВнешнихРесурсов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="79b0a2bd-d2e8-4d92-a48a-6251b381db7b">
+      <name>РегистрСведенийЗапросыРазрешенийНаИспользованиеВнешнихРесурсовВМоделиСервиса</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="40955688-c05d-4304-8a1c-d4cb364a5cff">
+      <name>РегистрСведенийЗапросыРазрешенийНаИспользованиеВнешнихРесурсовОбластейДанных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="e33879f7-5e7b-4ace-ba14-5946df8c4ab4">
+      <name>РегистрСведенийЗемельныеУчастки</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="799c40ed-7e8f-46f7-a8dc-422f214bf6e6">
+      <name>РегистрСведенийЗначенияГруппДоступа</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="b7ec5853-5eb2-47f5-90ef-ad8f0a7defbd">
+      <name>РегистрСведенийЗначенияГруппДоступаПоУмолчанию</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="760667c5-65a4-4225-80f3-b7f9e9d1e56a">
+      <name>РегистрСведенийИдентификаторыОбъектовВерсийРасширений</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="9f324038-bcdf-4c3f-b6a9-4c5b28f47fc5">
+      <name>РегистрСведенийИзмененияОбщихДанныхУзлов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="0abb4a9c-1cb5-4ea4-9861-008078f42a65">
+      <name>РегистрСведенийИспользованиеДополнительныхОтчетовИОбработокСервисаВАвтономномРабочемМесте</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="dc4f4d4f-a0d6-400e-aa8e-2b1a51db2e3c">
+      <name>РегистрСведенийИспользованиеПоставляемыхДополнительныхОтчетовИОбработокВОбластяхДанных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="88b96fd3-3e43-44e0-8513-5ea6a3e7d87a">
+      <name>РегистрСведенийИспользованиеПоставляемыхРасширенийВОбластяхДанных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="aca981e1-2770-4870-8bd8-4865be38e55b">
+      <name>РегистрСведенийИсторияАдресныхОбъектов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="a3d24276-d984-4b3c-84b5-9825bf485df5">
+      <name>РегистрСведенийКлючиДоступаВнешнихПользователей</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="6274c043-e650-46c8-a454-fa356dec9fee">
+      <name>РегистрСведенийКлючиДоступаГруппДоступа</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="2e140218-fa9e-4b4f-94a9-9c691d42fc41">
+      <name>РегистрСведенийКлючиДоступаКОбъектам</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="36157b26-3c67-45f9-86ad-490caf83366b">
+      <name>РегистрСведенийКлючиДоступаКРегистрам</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f742903d-368b-4b3c-ba3d-3fcd1506d165">
+      <name>РегистрСведенийКлючиДоступаКРегиструРезультатыПроверкиУчета</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="ef5e2af6-9c60-497f-bc93-06ee3924fda5">
+      <name>РегистрСведенийКлючиДоступаНаборовГруппДоступа</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="6153a04d-801d-4336-8a9b-4115c92248c5">
+      <name>РегистрСведенийКлючиДоступаПользователей</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="96fec588-694c-4ef3-aff2-1b51d09654da">
+      <name>РегистрСведенийКодировкиФайлов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f88dc156-ef77-4188-974a-05e65b3b86be">
+      <name>РегистрСведенийКомментарииОперацииСтатистики</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="2429d0c5-40de-4616-8571-bd8a5871d7c8">
+      <name>РегистрСведенийКомментарииСтатистики</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="be109f18-40fd-465a-a3d8-52a81b780467">
+      <name>РегистрСведенийКурсыВалют</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="1e2c8fa2-757f-4343-a755-2fe647b2f96d">
+      <name>РегистрСведенийКэшПрограммныхИнтерфейсов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="cde94ed4-cf3d-4b25-8a23-cfdea893a8f6">
+      <name>РегистрСведенийНаборыЗначенийДоступа</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="6bc8d5bf-c002-4d11-82ab-25f37e116134">
+      <name>РегистрСведенийНазначениеДополнительныхОбработок</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="1488dddc-2038-4d06-97f9-ee1e0de89b92">
+      <name>РегистрСведенийНаличиеФайлов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="4b02796a-1cf1-42ec-b3bf-0f02f37defab">
+      <name>РегистрСведенийНаследованиеНастроекПравОбъектов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="36223044-2d46-49ee-a540-bce70f9bbe4d">
+      <name>РегистрСведенийНастройкиВерсионированияОбъектов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="482bd9f1-8ed2-49e6-8343-7cecfe197c4d">
+      <name>РегистрСведенийНастройкиКомандПечати</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="636adf0c-21ec-48fc-87fe-bc32a003762d">
+      <name>РегистрСведенийНастройкиОбменаДаннымиXDTO</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="5fd4a8d2-58fd-4f98-b274-a23fce4b32b7">
+      <name>РегистрСведенийНастройкиОтправителя</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="406a4398-9145-40ab-afb2-6b68f8403ade">
+      <name>РегистрСведенийНастройкиОчисткиФайлов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="be342aee-92f6-4ba5-a6a2-3ad6681c5d02">
+      <name>РегистрСведенийНастройкиПравОбъектов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="bda8386d-d60e-4ab3-b08a-a858a499cdf2">
+      <name>РегистрСведенийНастройкиСинхронизацииФайлов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="5946cf57-52bb-4815-824a-f7cd7383c1fe">
+      <name>РегистрСведенийНастройкиТранспортаОбменаОбластейДанных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="fc962749-1135-4413-a599-2f461be3098a">
+      <name>РегистрСведенийНастройкиТранспортаОбменаОбластиДанных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7edbb082-9500-4e44-8060-c073550ee717">
+      <name>РегистрСведенийНастройкиТранспортаОбменаСообщениями</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="4931a107-c020-47cd-92aa-d4088adff1bd">
+      <name>РегистрСведенийНеразделенныеПользователи</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="5af88a16-dad3-48e5-805b-e5cd7a9e86a5">
+      <name>РегистрСведенийНомераОтсканированныхФайлов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="8ad6ff37-d899-40a5-a539-f6778879efc5">
+      <name>РегистрСведенийОбластиДанных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="03933e66-351b-4c8c-ab39-1c9c5127f09f">
+      <name>РегистрСведенийОбластиПерсональныхДанных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c9dc986a-3e1a-4de4-8247-092a4cd90b6e">
+      <name>РегистрСведенийОбластиСтатистики</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="fd8588c2-9cd9-4847-a33d-7c9d114f2b98">
+      <name>РегистрСведенийОбновлениеКлючейДоступаКДанным</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="8c695555-9ea3-4f51-9f85-fc2681d658ab">
+      <name>РегистрСведенийОбновлениеКлючейДоступаПользователей</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="b6c53660-991a-4210-93ce-1a89df39a0d8">
+      <name>РегистрСведенийОбработчикиСобытийСинхронизацииДанных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="73c27023-dad8-474a-9794-660198a97bf0">
+      <name>РегистрСведенийОбщиеНастройкиУзловИнформационныхБаз</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="d4ea565b-8437-4493-9d31-b9c95d0ef8b3">
+      <name>РегистрСведенийОперацииСтатистики</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="fdb5fadd-568f-401d-a105-84e9666a7fe4">
+      <name>РегистрСведенийОчередьИзвлеченияТекста</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="29f1ff77-0c97-4139-b433-3b02168a0a8a">
+      <name>РегистрСведенийОчередьИнсталляцииПоставляемыхДополнительныхОтчетовИОбработокВОбластиДанных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="70aeeffe-1cbc-4ce0-9f8e-fa895ff367bb">
+      <name>РегистрСведенийОчередьИнсталляцииПоставляемыхРасширенийВОбластиДанных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="6dea861d-763d-4aac-a235-73bade515aa0">
+      <name>РегистрСведенийПакетыДляОтправки</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="a41feb71-8d11-44ea-9a1e-25c6938bfd88">
+      <name>РегистрСведенийПакетыИнформацииПриЗапуске</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="2b029e59-17c2-4fa4-b96c-abeb0ca65f94">
+      <name>РегистрСведенийПараметрыОграниченияДоступа</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="63369f0b-2768-4611-9624-689ad83c685f">
+      <name>РегистрСведенийПараметрыРаботыВерсийРасширений</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="5ada59c9-aac4-4444-9b62-35a0513f1cf3">
+      <name>РегистрСведенийПараметрыРаботыПрограммы</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="9877631a-5d1f-4c2f-8381-03df228a093b">
+      <name>РегистрСведенийПодпискиПолучателей</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="1908f4f4-3831-4634-8bdd-d9107479838e">
+      <name>РегистрСведенийПользовательскиеМакетыПечати</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="a497e026-72c4-48e7-9e24-13b095cf5609">
+      <name>РегистрСведенийПользовательскиеНастройкиДоступаКОбработкам</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="54eb11d7-d7f2-4335-8478-b693d3c16656">
+      <name>РегистрСведенийПоставляемыеДанныеТребующиеОбработки</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="38b5d74e-1ed5-4a9d-9c85-ec088fa4f315">
+      <name>РегистрСведенийПоставляемыеМакетыПечати</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c78ec656-8661-4360-97a7-4c8940865412">
+      <name>РегистрСведенийПраваРолей</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="32fb5e5c-df51-4063-af5c-2dbc644f2f87">
+      <name>РегистрСведенийПравилаДляОбменаДанными</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="cd2424b3-b574-4745-824f-f1d7568037db">
+      <name>РегистрСведенийПредопределенныеВариантыОтчетовВерсийРасширений</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="bdf02dd2-2ff9-45a5-9817-05f815528f37">
+      <name>РегистрСведенийПрименениеРазрешенийНаИспользованиеВнешнихРесурсовВМоделиСервиса</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="eb5b9e82-b31d-475d-81c7-067ac076c1aa">
+      <name>РегистрСведенийПрименениеРазрешенийНаИспользованиеВнешнихРесурсовОбластейДанных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="ff926644-abfc-4201-a9f9-a694123b45c1">
+      <name>РегистрСведенийПричиныИзмененияАдресныхСведений</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="6b79458d-c633-4456-b153-2d47f0d7daf1">
+      <name>РегистрСведенийПроцессыДляЗапуска</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c579e663-1f62-466e-aa4e-f3055a44f686">
+      <name>РегистрСведенийПсевдонимыПредопределенныхУзлов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="62650b07-4d54-4995-a923-1c36fc8640e0">
+      <name>РегистрСведенийПубличныеИдентификаторыСинхронизируемыхОбъектов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="acccdfa8-2c59-41c8-9bcd-05c34c8c34aa">
+      <name>РегистрСведенийПутиКПрограммамЭлектроннойПодписиИШифрованияНаСерверахLinux</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="bd2cb26e-30d4-4234-b868-1496c11f9078">
+      <name>РегистрСведенийРабочиеКаталогиФайлов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="3d11d8ff-65fb-4967-97ed-ef666c48b8c8">
+      <name>РегистрСведенийРазрешенияНаИспользованиеВнешнихРесурсов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="07a70e59-ed9e-47f7-8c31-175a4c5d1376">
+      <name>РегистрСведенийРазрешенияНаИспользованиеВнешнихРесурсовВМоделиСервиса</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="38280c6f-c2a9-483f-8157-3b9a51046c6c">
+      <name>РегистрСведенийРазрешенияНаИспользованиеВнешнихРесурсовОбластейДанных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="e6da2d88-ace9-489b-88a8-2fe80cd8abdf">
+      <name>РегистрСведенийРежимыПодключенияВнешнихМодулей</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="5ed94c59-89b8-4ca0-ac3f-9c0d262a9b7e">
+      <name>РегистрСведенийРежимыПодключенияВнешнихМодулейВМоделиСервиса</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f81b9e4f-c0e1-4685-8450-193fd7928b9b">
+      <name>РегистрСведенийРежимыПодключенияВнешнихМодулейОбластейДанных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="eb6a4fce-7794-4223-8be6-c1a1b5c6433e">
+      <name>РегистрСведенийРезультатыОбменаДанными</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="06a9870d-1e43-4d4e-990f-a0f510587bbe">
+      <name>РегистрСведенийРезультатыПроверкиУчета</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="913c8586-1ef6-4b34-bd2b-90f9c0faa788">
+      <name>РегистрСведенийРейтингАктивностиОбластейДанных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="768a15ed-3bd1-49ee-89bb-04a26383f7a0">
+      <name>РегистрСведенийСведенияОПользователях</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="21b194c2-9fe4-4270-8dfc-bb0d2e7ca87a">
+      <name>РегистрСведенийСведенияОФайлах</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="4834d149-5f32-48eb-8e4a-014c563f63a1">
+      <name>РегистрСведенийСертификатыШифрования</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="536bee72-a776-4da9-92ff-49b749a3bd13">
+      <name>РегистрСведенийСессииОбменаСообщениямиСистемы</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="a1913224-39fd-4433-a279-e00b51d38f37">
+      <name>РегистрСведенийСклоненияПредставленийОбъектов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="d918970b-4ad8-4324-b9e4-d6abab53a742">
+      <name>РегистрСведенийСлужебныеАдресныеСведения</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="383f06e5-35b4-467c-af52-9092cfa36914">
+      <name>РегистрСведенийСообщенияОбменаДанными</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="fca8fbbe-afe8-4df6-a9ca-b3be93a4ec4f">
+      <name>РегистрСведенийСообщенияОбменаДаннымиОбластейДанных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="0d0948ee-5d39-45c8-b2aa-68a114a641a1">
+      <name>РегистрСведенийСоответствияОбъектовИнформационныхБаз</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="cf3e5179-ec8f-41c3-8b88-460f9fb4d05f">
+      <name>РегистрСведенийСоставыГруппПользователей</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="3a85ac4a-7399-4be0-ba68-a71c16752de3">
+      <name>РегистрСведенийСостоянияОбменовДанными</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="a3512ca6-66b4-466c-b674-4fa5906c4be3">
+      <name>РегистрСведенийСостоянияОбменовДаннымиОбластейДанных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="0f0410c5-4552-4280-9838-b19c08d54d99">
+      <name>РегистрСведенийСостоянияРассылокОтчетов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="dd9cbe91-33e9-41b1-aea5-918e7f666b6f">
+      <name>РегистрСведенийСостоянияУспешныхОбменовДанными</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="5527fd6d-fd76-40a8-9eaa-d7f43abb556f">
+      <name>РегистрСведенийСостоянияУспешныхОбменовДаннымиОбластейДанных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="509faa40-dd6e-4a75-bded-7f8473a133dd">
+      <name>РегистрСведенийСтатистикаКонфигурации</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="251d055b-e459-4590-8ca1-efa154842544">
+      <name>РегистрСведенийСтатусыСинхронизацииФайловСОблачнымСервисом</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="3d09c483-7667-4e36-af93-43894a0f2273">
+      <name>РегистрСведенийТаблицыГруппДоступа</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="0e372238-1ba8-48e9-bf71-b4599d1c8242">
+      <name>РегистрСведенийУровниСокращенийАдресныхСведений</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="b5667bdd-9949-4e79-954e-32568968dcbb">
+      <name>РегистрСведенийФайлыВРабочемКаталоге</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="4596f38f-9a2d-49e7-8a86-06a40392f9c7">
+      <name>РегистрСведенийХранилищеСертификатов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="dd00a042-2253-459d-ae4e-dfe9024dac54">
+      <name>РегистрСведенийЭлектронныеПодписи</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="88528ac9-27ac-43b3-9d48-3ad12742c6e9">
+      <name>РегистрСведенийВременныеИдентификаторыЗапросов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="d54453ed-2e97-4881-9904-72f0b157e6c3">
+      <name>РегистрСведенийДоступныеЛицензии</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="1be8932e-c454-4ba5-bef5-e7d1f98f3383">
+      <name>РегистрСведенийЗанятыеЛицензии</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="0345cafd-9567-4c6b-b69c-6224324c3c65">
+      <name>РегистрСведенийИнцидентыОткрытые</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f4877fc3-1e50-47b6-9afe-6358cc47ce9f">
+      <name>РегистрСведенийИнцидентыОтложенныеПроверки</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c84451bb-c990-4c1e-8660-f2bc6004e108">
+      <name>РегистрСведенийМиграцияПриложенийОчередьЗагрузки</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="795f0569-cfa5-48e7-a693-6c43ea64f4fe">
+      <name>РегистрСведенийМиграцияПриложенийСостояниеВыгрузки</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="027ccab2-7d9b-4123-bc29-99b89ea0bc7a">
+      <name>РегистрСведенийМиграцияПриложенийСостояниеЗагрузки</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="eca783ba-56c7-43b7-a318-9ddc9570a3cc">
+      <name>РегистрСведенийПросмотренныеДанныеИнформационногоЦентра</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="65ee6d7a-6352-4696-9fd2-35c7a02c4144">
+      <name>РегистрСведенийОграничениеСкоростиОтсылкиИнцидентов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="1d96956e-f124-49b4-834f-38819e2feb52">
+      <name>РегистрСведенийБухучетЗарплатыСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="34f866e1-fa88-42e3-a188-f25f110b38cf">
+      <name>РегистрСведенийВычетыПоДоходамНДФЛ</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="43324eb8-9dd4-41fe-b129-89cf16d5f3fb">
+      <name>РегистрСведенийДатыЗагрузкиПоследнихНовостей</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="8d2f980d-95ce-4596-9065-611a7fa13d79">
+      <name>РегистрСведенийДатыОбновленияСтандартныхСписковНовостей</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="05826edf-e68f-44f7-ae2b-de06964fa513">
+      <name>РегистрСведенийДокументыУчтенныеПриРасчетеНДФЛ</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="0eeb37a2-be5d-4d3e-97ee-1086ac26b409">
+      <name>РегистрСведенийДополнительныеНастройкиЗарплатаКадры</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="cb9a6815-dea1-4ff7-a46e-a718acd44ebe">
+      <name>РегистрСведенийДополнительныеРеквизитыУчетнойЗаписи</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="73b05313-e6ce-4c4f-87f9-483666ab6db2">
+      <name>РегистрСведенийДополнительныеРеквизитыУчетнойЗаписиПолучатели</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="4b5b62e6-50f2-4e90-914f-1f284418690b">
+      <name>РегистрСведенийДополнительныеФайлыРегламентированныхОтчетов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="898ec840-869f-4c05-bf11-6d8a2642fc5a">
+      <name>РегистрСведенийДопустимыеСочетанияКодовГруппСтажа</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="1529463e-d2e7-4e5d-b70b-d85edc937970">
+      <name>РегистрСведенийЖурналСобытийОбменСБанками</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="2db3543b-63e8-4ffc-983d-810c2251b2d5">
+      <name>РегистрСведенийЗаписиОСтажеСведенияОСтраховомСтажеЗастрахованныхЛицСЗВ_СТАЖ</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="ba8d04df-4f87-4327-8b31-0a827acfc747">
+      <name>РегистрСведенийЗначенияКатегорийДляОбластиДанных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f21ad871-3866-423f-857c-d8e5bc7ce39c">
+      <name>РегистрСведенийЗначенияКатегорийОбщие</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="450bb804-afe2-4ad0-be54-c0574c7bfe04">
+      <name>РегистрСведенийЗначенияКатегорийПользовательские</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="d0689e48-05b9-491f-b0ed-c87f94c83dbc">
+      <name>РегистрСведенийЗначенияСтроковыхРеквизитов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="03d19ad1-dbdb-4c9b-af2a-98c4a4a3db70">
+      <name>РегистрСведенийИсключенныеИзОбработкиСертификаты</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="5a97d70e-3848-4bc3-b6c2-eefb21f00a97">
+      <name>РегистрСведенийИсключенныеИзОбработкиТранспортныеСообщения</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="a898b4b5-04ff-4843-8dc9-1bcdf34de40f">
+      <name>РегистрСведенийИспользованиеОбменаЗарплата3Бухгалтерия3ПоОрганизациям</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="dc697922-3935-41d0-b030-4f6c2d897dd7">
+      <name>РегистрСведенийКатегорииНовостейИнтервалыВерсий</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="2bcc2c7b-d58a-49a7-a45d-b04a45b1a0ac">
+      <name>РегистрСведенийКатегорииНовостейИнтервалыВерсийНеобработанные</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c0d4753c-c1a7-4596-a0c3-7c7522d53224">
+      <name>РегистрСведенийКатегорииНовостейПростые</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="cf7f5162-32f1-4a4b-a24c-ddb524f11c5c">
+      <name>РегистрСведенийКатегорииНовостейПростыеНеобработанные</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7bdba7ad-4c8d-4987-b9de-eb0c255d36bd">
+      <name>РегистрСведенийКлассыУсловийТрудаПоДолжностям</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="23579396-592d-48ca-a5ee-a69bd276020d">
+      <name>РегистрСведенийКорректирующиеФормыРСВ_1</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="dd6f8294-b741-48a1-9743-53c44da7a64f">
+      <name>РегистрСведенийКэшДанныхКлассификаторов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="74cbcd24-1230-4997-8c08-6423d2a1d30e">
+      <name>РегистрСведенийМакетыКомпоновкиДанных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="e6bfb0bf-f395-416e-824f-459f35676205">
+      <name>РегистрСведенийМаксимальныйРазмерЕжемесячнойСтраховойВыплаты</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="822fbcf6-d955-4663-ae8a-1097ab618867">
+      <name>РегистрСведенийМинимальнаяОплатаТрудаРФ</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="1e9217c9-f95e-4072-a663-1f55678746c1">
+      <name>РегистрСведенийНастройкиАвторизацииВ1СДокументообороте</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="b233594a-9ca3-4f52-a6e4-d5fd0ff19d8b">
+      <name>РегистрСведенийНастройкиПользователейБИП</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="5784a55a-ed13-461b-8279-6a10d39d8914">
+      <name>РегистрСведенийНастройкиПроверкиОтчетностиПерсУчета</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="0bdfa05d-398d-4ca4-b17d-487e789dd7eb">
+      <name>РегистрСведенийНастройкиУчетаПособийСоциальногоСтрахования</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7f66dc13-2f95-4d02-8110-aa8dda466005">
+      <name>РегистрСведенийНеобрабатываемыеТранспортныеСообщения</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="d02dc6e9-1093-44e3-8102-9c077d1aeaaf">
+      <name>РегистрСведенийОбновлениеКлючейДоступаТекущиеЗадания</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="9dd23e20-40a1-4330-a83b-c85ee90fbac1">
+      <name>РегистрСведенийОбъектыИнтегрированныеС1СДокументооборотом</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="6ddcf8d3-c064-411f-ac06-8c3b43201928">
+      <name>РегистрСведенийОрганизацииВКоторыхРаботалиСотрудники</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="60748d99-fb8e-4ff0-a994-b195b47ec5b9">
+      <name>РегистрСведенийОтборыПоЛентамНовостейДляОбластиДанных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="78e30401-58b5-4ab8-90f4-7dcb241d409d">
+      <name>РегистрСведенийОтборыПоЛентамНовостейОбщие</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="5fb7051c-973e-4408-b58c-568a714e5627">
+      <name>РегистрСведенийОтборыПоЛентамНовостейПользовательские</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="be5c857b-8d56-4d25-9bfe-6a2108d87cc3">
+      <name>РегистрСведенийОтключенныеЛентыНовостей</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="cc15f27c-4c3d-481e-8889-d54449491676">
+      <name>РегистрСведенийОтключенныеЛентыНовостейДляОбластиДанных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f6498f02-42ba-437f-8c9b-50272366556b">
+      <name>РегистрСведенийОтключенныеПанелиКонтекстныхНовостей</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="612c83e0-71db-42f8-ac7d-7c3d95369e12">
+      <name>РегистрСведенийОтправкиОтчетностиКОбработке</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="5de06a25-eaff-46c4-b44d-bb16cba21e55">
+      <name>РегистрСведенийОчередьОбновляемыхПоставляемыхРасширенийВОбластяхДанных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="065e2967-a208-4f7c-abd1-b2153955a6cc">
+      <name>РегистрСведенийОчередьРасширенийДляОповещений</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c882e79c-5741-420e-9338-8d802f77788b">
+      <name>РегистрСведенийОчередьСообщенийВ1СДокументооборот</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="1c8dcc25-2f14-4aa8-9749-5146ef468fa3">
+      <name>РегистрСведенийПакетыОтчетности</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7c55cb5a-333d-4de3-99df-17a9e7a46029">
+      <name>РегистрСведенийПараметрыОбменСБанками</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="40121278-3ad1-4447-bf1a-7d05da1481c1">
+      <name>РегистрСведенийПараметрыПериодовСтажаПФР</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f7551e03-6e0b-424d-878f-949f59a482b2">
+      <name>РегистрСведенийПериодическиеСвойстваНовостей</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="ad548dbe-dc12-42ff-9d10-2966e8f927ed">
+      <name>РегистрСведенийПериодыСтажаПФР</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="0823240a-d35c-48a8-8052-70f3f1235572">
+      <name>РегистрСведенийПечатныеБланкиРегламентированныхОтчетов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="3f6e91f0-6cf4-4fbe-b301-0f928a761e31">
+      <name>РегистрСведенийПлатежныеДокументыПеречисленияЗарплаты</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="06c00c94-a90c-4bc6-a765-b8c96804de2c">
+      <name>РегистрСведенийПодписываемыеВидыЭД</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c54e0b21-2f52-4119-a543-4c6d3b62a29b">
+      <name>РегистрСведенийПоследняяПопыткаРасшифровкиТранспортногоСообщения</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="435b7505-5364-400a-a1f8-164058ca5602">
+      <name>РегистрСведенийПравилаОтправкиОтчетностиПоФизЛицам</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="5568f6a9-2b61-4bdd-ba6d-fea1f22c55ec">
+      <name>РегистрСведенийПредельнаяВеличинаБазыСтраховыхВзносов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="074371eb-db15-46f4-83b3-7263bb7040ef">
+      <name>РегистрСведенийПредставленияОснованийУвольнения</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="51966b63-91cd-46c1-a8f0-c98c4e26983b">
+      <name>РегистрСведенийПривязкаНовостейКМетаданным</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="2dc00f53-f3ad-4e90-b731-0d976407909f">
+      <name>РегистрСведенийПризнакиАрхивированияФайловДОСКонтролирующимиОрганами</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="b50322eb-212c-4b27-be58-cdac49c9c862">
+      <name>РегистрСведенийПрименяемыеТарифыСтраховыхВзносов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="cc1cfa29-3123-49f5-af26-9b260242319c">
+      <name>РегистрСведенийРазмерВычетовНДФЛ</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f08c4e86-441b-48f3-990c-b3967037f576">
+      <name>РегистрСведенийРазмерВычетовНДФЛВторичный</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f7f6b511-d0cf-4220-bb6a-8a90f4d6862a">
+      <name>РегистрСведенийРазрешенныеДляРедактированияЛентыНовостей</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="27a49504-1662-4b99-b957-bd9116171c43">
+      <name>РегистрСведенийРассчитанныеОтборыПоНовостям_ДляОбластиДанных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7335ef16-65e8-448d-bde0-68601c327a3c">
+      <name>РегистрСведенийРассчитанныеОтборыПоНовостям_Общие</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="54c6b33c-6172-4bf3-aab8-72041b66d070">
+      <name>РегистрСведенийРассчитанныеОтборыПоНовостям_Пользовательские</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="ac8afc5a-8a27-4aa5-9130-fae70daf595b">
+      <name>РегистрСведенийРассчитанныеОтборыПоНовостям_РедкоМеняющиеся</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="55010686-9ba6-4e41-9fc7-ca79e2376f47">
+      <name>РегистрСведенийРедактируемыеРеквизитыКодаДоходаНДФЛ</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c377012b-ab37-49ad-a469-886d927f0986">
+      <name>РегистрСведенийРеквизитыПлатежныхДокументовПеречисленияЗарплаты</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7f6e9b8c-25d0-4934-8e5a-f90444831ca7">
+      <name>РегистрСведенийРеквизитыУведомленияИФНСНаЗачетАвансовыхПлатежей</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="1fc03cda-f869-42bd-a0b9-b9ba230336c0">
+      <name>РегистрСведенийРесурсыМеханизмаОнлайнСервисовРО</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="1fcde169-c053-430f-b712-dfd160fe6363">
+      <name>РегистрСведенийСведенияОРежимахРаботыФормыСотрудника</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="8f37ecf0-da9c-4f44-8b82-6301104611f9">
+      <name>РегистрСведенийСведенияОСертификатахОбменСБанками</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f82d8b9a-c8ec-47e1-8c39-078e2fb26b42">
+      <name>РегистрСведенийСвойстваНовостей</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7f93e79b-fb02-4b73-9a3d-95345441dd63">
+      <name>РегистрСведенийСвязанныеОбъектыОбменСБанками</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="31546059-b80a-4f0f-83e8-80f13903ac83">
+      <name>РегистрСведенийСкрытыеРегламентированныеОтчеты</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="d3222841-dba7-4d6d-ad08-489be3526ab8">
+      <name>РегистрСведенийСоставДокументовЗарплатаКадры</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="d39a39d3-74dc-4be9-b409-fa07992b4e50">
+      <name>РегистрСведенийСостояниеПодписанияЭД</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="3f6ce19c-39af-4d59-9157-b92956764cd6">
+      <name>РегистрСведенийСостоянияНовостей</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="16ca319c-a1f1-47a4-b240-3266ebe54f46">
+      <name>РегистрСведенийСостоянияОбменСБанками</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="6fd6f39f-bfd4-42bf-8d3d-ecef1c111614">
+      <name>РегистрСведенийСостоянияПроверокВеденияУчета</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="6ad69159-5b36-4bc0-bd84-09ccfb952cf3">
+      <name>РегистрСведенийСостоянияСогласованияВДокументообороте</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="4d14c4ed-eeef-4683-a426-e20886e950d4">
+      <name>РегистрСведенийСправкиНДФЛДляИФНССведенияОВычетах</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f51340aa-85a8-422f-bc0c-4b3db431ba8f">
+      <name>РегистрСведенийСправкиНДФЛДляИФНССведенияОДоходах</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="25b4c3a2-cc61-4ed7-b9e9-4faaf4584321">
+      <name>РегистрСведенийСтраховыеВзносыСкидкиКДоходам</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="06127b9e-3723-4a09-a95f-9ddeedca0449">
+      <name>РегистрСведенийТарифыВзносовЗаЗанятыхНаРаботахСДосрочнойПенсией</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="3d5461ff-6466-483c-9040-c3ea86bc32af">
+      <name>РегистрСведенийТарифыВзносовПоРезультатамСпециальнойОценкиУсловийТруда</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="0d691872-fff8-48d5-8575-fffb7e6215d1">
+      <name>РегистрСведенийТарифыСтраховыхВзносов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="e92fb923-0678-482e-9f0d-31dc1c4d3fb4">
+      <name>РегистрСведенийТерриториальныеУсловияДополнительныеПФР</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="d58196b4-c9b7-43dd-b3c8-cbe04639245e">
+      <name>РегистрСведенийТикетыОбменСБанками</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="71d625ed-2a7a-431b-81d3-e76ce1b6b2b1">
+      <name>РегистрСведенийУчетнаяПолитикаПоНДФЛ</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c612f4e7-b785-42c9-b89c-c6ff18915d5e">
+      <name>РегистрСведенийФизическиеЛицаДокументов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="bb7fa315-5458-4a99-8f41-e6fd7d35983e">
+      <name>РегистрСведенийШаблоныПечатиМашиночитаемыхФорм</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="fd5ebf9b-fccf-4d8c-a145-3b91cd64ff43">
+      <name>РегистрСведенийШаблоныЭВФОтчетовСтатистики</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="e0053b6c-fed9-4167-a147-82b3042ce1b8">
+      <name>РегистрСведенийДатыВступленияВСилуНА</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7119ece6-13ba-4d21-b48e-cdb89be928c5">
+      <name>РегистрНакопленияНачисленияПоДоговорамГПХ</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="a5ec6759-5672-4fd5-9202-7a7bb9bad8a1">
+      <name>РегистрСведенийНастройкиРасчетаЗарплаты</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="bec61390-424c-485b-99cb-62da1d348d79">
+      <name>РегистрСведенийОплаченныеДоговоры</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c43d5076-3270-42cb-af1f-4e4919e6d7c7">
+      <name>РегистрСведенийПериодыДействияДоговоровГражданскоПравовогоХарактера</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="2a7bc13b-20a7-42e3-88e9-15bb0a10136c">
+      <name>РегистрСведенийПлановыеНачисленияПоДоговорам</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="9f69c518-d26c-4831-b9e7-1e97c36bcc84">
+      <name>РегистрСведенийУсловияДоговораГПХ</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="981f7f77-eca1-4f11-8287-a2057e4e6cb6">
+      <name>РегистрСведенийОбщиеПоставляемыеМакетыПечати</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="417dee39-b1ee-4a69-a807-222060fe0359">
+      <name>РегистрСведенийИсторияСамостоятельныхКлассификационныхЕдиниц</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="71270d03-5d3c-4cf5-acb4-666890185ca1">
+      <name>РегистрСведенийИсторияСамостоятельныхКлассификационныхЕдиницВторичный</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="b6931bef-81ae-49f7-ac57-8ceb1f579844">
+      <name>РегистрСведенийСертификатыПереданныеПФР</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7010b9b7-c30d-48d8-9fcc-a89b3c53a083">
+      <name>РегистрСведенийСостояниеПодключенияКЭДОсПФР</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="9ee74c3a-929d-4e4c-afe2-610630661c2d">
+      <name>РегистрСведенийЗаявленияОВеденииТрудовыхКнижек</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="034b7cc7-fef8-4eef-96fc-69c8fd3e85cb">
+      <name>РегистрСведенийЗаявленияОВеденииТрудовыхКнижекОтозванные</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="5eecf735-c8f8-4b5a-997f-339519464adf">
+      <name>РегистрСведенийЗаявленияОВеденииТрудовыхКнижекПереданные</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7a488fbf-33e2-41d3-8adc-b79f6ca71ef9">
+      <name>РегистрСведенийМероприятияТрудовойДеятельности</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="2c9bf53e-1da9-4877-8170-dac17aff1372">
+      <name>РегистрСведенийМероприятияТрудовойДеятельностиПереданные</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="242bebe7-905b-4b2e-9063-6c835cb9c284">
+      <name>РегистрСведенийМероприятияТрудовойДеятельностиПрочие</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="631b8f34-c8d0-4b21-9722-012d603fc653">
+      <name>РегистрСведенийПериодыНерабочихДнейКалендаря</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="1ae05d10-7ff7-47c6-bd64-7dbe6c83af63">
+      <name>РегистрСведенийНастройкиЭлектронныхТрудовыхКнижек</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c355fa80-19ee-4877-85a6-50d40a2845f6">
+      <name>РегистрСведенийВходящиеСообщенияСЭДОФСС</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="ae1ab01b-7d9a-4270-a09b-2b6ecc879c73">
+      <name>РегистрСведенийЖурналЗапросовКСерверамФСС</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="b6411bc3-12cf-4a41-a96d-b989fb3c062b">
+      <name>РегистрСведенийНастройкиСервисаКабинетСотрудника</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7cae521d-fabf-42ca-ba8b-ba21b6113307">
+      <name>РегистрСведенийРасчетныеЛисткиКабинетСотрудника</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="d4d34917-07c7-49db-98e3-53181cd38140">
+      <name>РегистрСведенийСостояниеОтложенногоПодключенияКСервису</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="02862fa7-a84c-447d-a197-b4dba4ecd3a5">
+      <name>РегистрСведенийНастройкиСистемыНалогообложения</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="89895e91-0c7c-43c7-b109-aa6d1b692a31">
+      <name>РегистрСведенийЗапущенныеОбработчикиОчередиЗаданий</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f52a7223-a4d8-4146-b656-8ab83c2b62f1">
+      <name>РегистрСведенийНеудаленныеОбъекты</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="e52d9d7f-23aa-4015-9ab3-28181392ec0d">
+      <name>РегистрСведенийОбработчикиОбновления</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="0c76b037-d33d-40ea-bd78-3b6e7dc08ea1">
+      <name>РегистрСведенийОбработчикиОбновленияОбщихДанных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="89afe4ac-2946-4dec-9abc-d6422c100372">
+      <name>РегистрСведенийПоставляемыеДанныеТребующиеОбработкиВОбластях</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="55b6eb7e-53f1-438c-8bf3-9660141d3cda">
+      <name>РегистрСведенийПотокиОбновления</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="fb5d610e-c766-406d-89aa-88207c52275f">
+      <name>РегистрСведенийСводныеПриложенияОчередьЗагрузки</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="d1790852-ddd3-4a46-a3e3-f5d3a0486854">
+      <name>РегистрСведенийСводныеПриложенияСостояниеВыгрузки</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="0e8057df-e164-4fc2-82ca-d583959570a3">
+      <name>РегистрСведенийСводныеПриложенияСостояниеЗагрузки</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="1e2748e0-ee18-4e49-97e8-c48905d05c2b">
+      <name>РегистрСведенийУдаляемыеОбъекты</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f45dc9f8-c2a0-479a-aa69-36cecebe1092">
+      <name>РегистрСведенийНастройкиУчетныхСистем</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="5863b60d-466d-4d33-9bc8-1dd924588101">
+      <name>РегистрСведенийОбъектыКОтправке</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="103150c2-372d-42f3-8ef2-ff8be7f4b942">
+      <name>РегистрСведенийСвойстваЗаданий</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="554e0cc9-918c-4344-a8a8-bba82930ccda">
+      <name>РегистрСведенийСостоянияИнтеграцииОбъектов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="88663175-3b72-4258-a845-eb5700d792d2">
+      <name>РегистрСведенийФайлыОбластейДанных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="348158af-7ddf-47e1-8f15-eea7ee733717">
+      <name>РегистрСведенийХранилищеДанныхМультибух</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="ec201184-6885-421a-8a9b-8f6afab5f943">
+      <name>РегистрСведенийНастройкиКадровогоУчета</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7a3be96c-4e87-4274-8011-029445b182b7">
+      <name>РегистрСведенийНастройкиПрямыхВыплатФССОрганизаций</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="8319bd0e-3f30-4374-ac3b-85d920c1de49">
+      <name>РегистрСведенийНастройкиПрямыхВыплатФСССотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="edbe9ec8-b900-4704-9332-a8b3b5318854">
+      <name>РегистрСведенийНастройкиПрямыхВыплатФСССотрудниковПодробности</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c6409ca2-e379-403b-a2c6-2b0d48b5908b">
+      <name>РегистрСведенийПравилаОбработкиЗаявокСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="04f88bbd-663e-49ae-8b39-584cec62e9a9">
+      <name>РегистрСведенийПодписиСертификатовДокументооборота</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="8d57de0a-5499-4db9-8ad1-972a36164d99">
+      <name>РегистрСведенийКэшПереводов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="43307eb8-10db-4c09-bcaf-4f4ea7deea49">
+      <name>РегистрСведенийИсторияЗапускаЗаданийОчереди</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="a9e34843-5f93-4c94-9ff3-56d9003722a8">
+      <name>РегистрСведенийРазмерОбъектовМетаданныхПриложений</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="5463393a-1b4a-4ea0-be95-fdd1ea99823f">
+      <name>РегистрСведенийРазмерПриложений</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="28607596-b5b6-4702-a7fa-3c5a00db5643">
+      <name>РегистрСведенийИдентификаторыДокументовНаРаботаВРоссии</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="9abf2687-4637-4bc4-b35c-fadce6b48d2d">
+      <name>РегистрСведенийПодписанныеПечатныеФормы</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="aa401960-a16b-4809-a910-a71ab3b3db45">
+      <name>РегистрСведенийОбработчикиОбменаКабинетСотрудника</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="fae45f93-124c-4239-8998-fdce32a26b8e">
+      <name>РегистрСведенийНастройкиИнтеграцииКабинетСотрудника</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="341f797c-e7a6-44e0-8f38-e94f4ab6e41d">
+      <name>РегистрСведенийОснованияУвольненияВАрхиве</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="6279faff-fa9c-436f-9e4c-968825b4df39">
+      <name>РегистрСведенийИспользуемыеВидыДоступа</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="e2a9178a-b795-496f-8e1e-05e75e75e3cd">
+      <name>РегистрСведенийИспользуемыеВидыДоступаПоТаблицам</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="aa2c3e54-46de-4ac1-9411-cb740d405fc5">
+      <name>РегистрСведенийСертификатыПользователяDSS</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="2a2e73aa-e7dd-489e-b598-5b89f589575d">
+      <name>РегистрСведенийИспользуемаяФункциональностьСервисаКабинетСотрудника</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="668d0fd0-caa5-456e-a754-3549ef072ead">
+      <name>РегистрСведенийНастройкиЗаявленийНаОтпускКабинетСотрудника</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="36d198d8-f8cc-49b9-bcb5-f4bade9a1b84">
+      <name>РегистрСведенийАвторизацияВСервисе1СФреш</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="ba323df8-9660-4eee-adc7-60c9ada9b9c5">
+      <name>РегистрСведенийРазделыДатЗапретаИзмененияОбъектовБЗК</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7077612e-a880-4255-90be-103f5b953500">
+      <name>РегистрСведенийПользователиКОбновлениюУведомлений</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="1a402aef-460a-493c-9b9d-88436ac082bc">
+      <name>РегистрСведенийОтчитывающиесяПоВзносамОрганизации</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="fb98f8ad-3b31-4c03-84cc-b6dda7d84713">
+      <name>РегистрСведенийОчередьОбработкиКадровыхДанныхФСС</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="3c2c626c-f1f0-4eba-af9d-299c9656d9aa">
+      <name>РегистрСведенийНастройкиПечатныхФорм</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c5c1d9df-4d9f-43d2-9baf-3da34f79f76a">
+      <name>РегистрСведенийПодписанныеОбъектыПользователей</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="9eedea9c-97a8-4260-a19c-cbb5e4512e41">
+      <name>РегистрСведенийРегистрацииОтветовНаЗапросыФССДляРасчетаПособий</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="514ef289-a7c9-4c37-8830-2c41c94ebc83">
+      <name>РегистрСведенийИзмененияФизическихЛицБронированияКомандировок</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="a786ebb9-65f7-4665-96fe-8eef8dc826ce">
+      <name>РегистрСведенийНастройкиСистемыБронированияКомандировок</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="4abaa791-8687-4926-a503-5e8439f700ac">
+      <name>РегистрСведенийПодразделенияБронированияКомандировок</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="bffba0b9-bc70-4ade-a91c-07bde66cc92c">
+      <name>РегистрСведенийФизическиеЛицаБронированияКомандировок</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="2919d269-1ee3-484f-869d-4b140c6bc130">
+      <name>РегистрСведенийИдентификаторыОрганизацийКабинетСотрудника</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="91adab4f-ca15-44bb-8308-922bc77020a7">
+      <name>РегистрСведенийЗапланированныеДействияСФайламиДокументовКЭДО</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7221726a-c05e-4c11-84d9-4fbb04c9e196">
+      <name>РегистрСведенийПодписиДокументовКЭДО</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="52ddb1f8-5993-43e0-99f8-b9814e8b2733">
+      <name>РегистрСведенийНастройкиОбменаСервисаПодписи</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f5ba6fc5-c672-4d7b-b259-6b6826da69b0">
+      <name>РегистрСведенийХранилищеСертификатовПолучателей</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="e0db9937-0cd5-47b4-8577-1d2a4ae9d429">
+      <name>РегистрСведенийДлительныеОперации</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="a7ad2441-21e0-4dc4-a2b4-3923ceae68e5">
+      <name>РегистрСведенийЗаявленияНаВыпускСертификата</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="0c86090e-7fc6-4009-b6b6-933017787146">
+      <name>РегистрСведенийОповещенияПользователейСертификатов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="18c9b9d4-48eb-45c4-95a2-25fc7b6e1739">
+      <name>РегистрСведенийПрогрессОбновления</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="852ae213-bc00-4b44-adee-cbe7830018d0">
+      <name>РегистрСведенийНастройкиПечатныхФормБЗК</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="06c795fe-c079-49ed-bd9d-918790fcd805">
+      <name>РегистрНакопленияНачисленияУдержанияПоСотрудникамАвансом</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="88af7961-bab1-4af4-8312-296af3069897">
+      <name>РегистрНакопленияОтработанноеВремяПоСотрудникамАвансом</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="658aae4a-718b-497d-8be4-b8b42a5b8fa3">
+      <name>РегистрСведенийНастройкиЛентНовостейПользовательские</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="b4481c2f-6415-4d7a-8e44-a85fa2e3897a">
+      <name>РегистрСведенийОтправленныеСерверныеОповещения</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="1f607c15-e7f4-4eb3-bdd7-878d7e808b8b">
+      <name>РегистрСведенийПериодическиеСерверныеОповещения</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="e4f36d43-a3b9-46d1-81f7-1d5ed3003273">
+      <name>РегистрСведенийСведенияОПользователяхСервиса</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="0fdb6119-8b25-43e0-b225-70a9adb1b2e5">
+      <name>РегистрСведенийФайлыВременногоХранилища</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="05dca8aa-8a77-4b02-8fa4-360eaae7c655">
+      <name>РегистрСведенийРегистрацииИсходящихСообщенийОСтраховыхСлучаяхФСС</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7535e52e-ade7-4bfe-b161-fd34cb671837">
+      <name>РегистрСведенийРегистрацииУведомленийОПрекращенииОтпускаПоУходуЗаРебенком</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="25891a94-4a90-4b2d-b218-715a29f32fb6">
+      <name>РегистрСведенийСостояниеСогласияНаПрисоединениеККЭДО</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f762381b-5a40-42b0-b8a4-b75d05172d57">
+      <name>РегистрСведенийФизическиеЛицаПрисоединенныеККЭДО</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="688de41b-8f40-4a6c-a537-29db86de0320">
+      <name>РегистрСведенийСвойстваОтветовНаТребования</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f489749f-7dae-459b-b1e5-53ffc4765807">
+      <name>РегистрСведенийИсключенныеОрганизацииОбменаСКО</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="a0bf1878-c922-4ca6-af31-3f039cb64392">
+      <name>РегистрНакопленияБухучетНачисленияУдержанияПоКонтрагентамАкционерам</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="157e602d-471e-4e96-9933-efe94d2c1998">
+      <name>РегистрНакопленияБухучетНачисленияУдержанияПоСотрудникам</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="960f065a-fde7-41ac-aee2-636666255723">
+      <name>РегистрНакопленияБухучетНачисленияУдержанияПоСотрудникамАвансом</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="ac6c04a1-6c58-4fa5-a612-7213f5651827">
+      <name>РегистрНакопленияВзаиморасчетыПоЗаймамСотрудникам</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="8b3b4df0-ef9f-4978-a7a1-f8651d578054">
+      <name>РегистрНакопленияВзаиморасчетыСКонтрагентамиАкционерами</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="723a6d31-6863-4df7-90ec-184f936edb84">
+      <name>РегистрНакопленияВытесняемоеПлановоеВремяСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f85ca5b8-78c7-4923-b2a9-219533b49f6f">
+      <name>РегистрНакопленияДанныеИндивидуальныхГрафиковСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="08a7051c-beca-495a-ad3d-35e90fc19657">
+      <name>РегистрНакопленияДанныеОВремениДляРасчетаСреднегоОбщий</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="72873e96-1caa-4efd-b2d3-53f7973e20b4">
+      <name>РегистрНакопленияДанныеОНачисленияхДляРасчетаСреднегоЗаработкаОбщий</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7829f951-8855-42ca-bfe3-1c6f42eb2e83">
+      <name>РегистрНакопленияДанныеОНачисленияхДляРасчетаСреднегоЗаработкаФСС</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="566db20b-367b-492f-8b81-079a3459d474">
+      <name>РегистрНакопленияДанныеОперативногоУчетаРабочегоВремениСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="43c11da6-9424-487b-9950-bf783817d7d1">
+      <name>РегистрНакопленияДанныеСводногоУчетаРабочегоВремениСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="2ab498c7-069f-46b6-8984-967358703641">
+      <name>РегистрНакопленияДанныеСтрахователейДляРасчетаСреднегоЗаработкаФСС</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="06fc60ce-e84d-422e-8d12-3ff2893b8d5a">
+      <name>РегистрНакопленияДанныеТабельногоУчетаРабочегоВремениСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="6a6cde7f-ce32-42bc-92ea-2445cae4d2ee">
+      <name>РегистрНакопленияДниЧасыОтгулов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="1f4e6f85-9b17-40e2-9ba3-8bcdc2292112">
+      <name>РегистрНакопленияДополнениеРасчетнойБазыУдержаний</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="759e43ac-362a-4e52-b3e2-797e23ee53d2">
+      <name>РегистрНакопленияЗадолженностьПоУдержаниямФизическихЛиц</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="81095f66-f9d1-459f-9dc3-c02d4d9a1984">
+      <name>РегистрНакопленияЗначенияОперативныхПоказателейРасчетаЗарплатыОрганизаций</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="3f91727a-eb03-48d0-9714-6302456590c8">
+      <name>РегистрНакопленияЗначенияОперативныхПоказателейРасчетаЗарплатыПодразделений</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="0a687ecf-e5f6-496d-ba8e-4a58ee7811f1">
+      <name>РегистрНакопленияЗначенияОперативныхПоказателейРасчетаЗарплатыСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="9aa1aaf1-7d2f-43c7-ba8d-6dd4125820b9">
+      <name>РегистрНакопленияНачисленияУдержанияПоКонтрагентамАкционерам</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f1d78cd6-07d1-459c-8c79-a58d2c52e912">
+      <name>РегистрНакопленияОтработанноеВремяПоСотрудникамКорректировка</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="aa2cbf70-2c09-4082-9da6-7dac59f848d2">
+      <name>РегистрНакопленияОтражениеВБухучетеНачисленнаяЗарплатаИВзносы</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="9ba6b27f-c872-4917-86da-371e73302cc3">
+      <name>РегистрНакопленияОтражениеВБухучетеНачисленныйНДФЛ</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="5dbd7971-9de5-40a1-998a-bd631aae4147">
+      <name>РегистрНакопленияОтражениеВБухучетеУдержаннаяЗарплата</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="fd77337d-016f-44f2-85ed-668a7ab26a8d">
+      <name>РегистрНакопленияОтражениеВБухучетеУдержанныйНДФЛ</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="d8a57835-a9c5-491b-b400-656215d4087f">
+      <name>РегистрНакопленияПериодыУходаЗаБольнымиРодственниками</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="25057e71-c1ca-4129-a726-423a8b7c4def">
+      <name>РегистрНакопленияУдержанияДоПределаПоСотрудникам</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f6bd8fc2-0f6f-4fed-b112-470b0d8b0810">
+      <name>РегистрНакопленияУдержанияПоИсполнительнымДокументам</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7c77b9dc-e7be-44a1-a19c-3422dae98e1a">
+      <name>РегистрНакопленияФактическиеОтпуска</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f4f6e4d2-8ff5-46d1-91b7-fa33036f3972">
+      <name>РегистрРасчетаНачисления</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="373f5973-f8aa-4af8-8bf5-986a38a0ea0d">
+      <name>РегистрРасчетаУдержания</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="9a4cf2bc-28a7-4680-a22a-6dcfef56a754">
+      <name>РегистрСведенийАвтоматическиОбновляемыеГрафикиРаботыСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="1c955dd3-c9d7-455b-890d-556785eb3e5f">
+      <name>РегистрСведенийАктуальностьИнформацииОбОтпуске</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="6d76a70d-e58a-420b-8366-aabc31e8ede8">
+      <name>РегистрСведенийБронированиеСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="4ed3d7a4-0033-49ce-b164-af44e6f4a5f3">
+      <name>РегистрСведенийБухучетЗарплатыПервичныхДокументов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="90a93d88-71e3-403d-8b5d-49f29fbeb1dc">
+      <name>РегистрСведенийБухучетЗарплатыПодразделений</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="91694251-ed0d-433e-bdc9-f81d16fa6598">
+      <name>РегистрСведенийБухучетЗарплатыТерриторийВыполненияРабот</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="daf78439-a076-4d45-a7ec-98bf9b9b6fc0">
+      <name>РегистрСведенийБухучетИзлишнеУдержанногоНДФЛ</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="2603b04d-bc16-46f1-bdad-81ad64b92300">
+      <name>РегистрСведенийБухучетПлановыхУдержаний</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="b5df8047-4db9-41f8-a25c-2146934ab9ec">
+      <name>РегистрСведенийБухучетРаботСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="1970238c-c887-4377-b070-1a6aee64e76b">
+      <name>РегистрСведенийБухучетРабочегоВремениСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="abb1e859-7882-418b-b20b-a0a4488bf7bf">
+      <name>РегистрСведенийБухучетРаспределениеОсновногоЗаработка</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="0290d040-dd43-41a4-953e-ea66a3582fa6">
+      <name>РегистрСведенийВеличинаПрожиточногоМинимума</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="91dffee5-b114-4fe4-b8de-42bc1bb735eb">
+      <name>РегистрСведенийВидыВремениДляВыявленияНачислений</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="10746b8f-18c6-44c9-92ed-6ebfbe5e782a">
+      <name>РегистрСведенийВидыЗанятостиСотрудниковИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="0f3f081e-86f5-485d-adfc-1eecd8618dc7">
+      <name>РегистрСведенийВидыСтажаТрудовойДеятельностиФизическихЛиц</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="24975b7b-795e-471c-bf95-5250120b2bfb">
+      <name>РегистрСведенийВнеочередныеАттестацииСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="13b58be8-f678-40d7-a30f-1c7c6f6d224c">
+      <name>РегистрСведенийВоинскийУчет</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="169b230f-473d-4f3a-89c2-71b53550aa97">
+      <name>РегистрСведенийВремяРегистрацииДокументовПлановыхНачислений</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f68f5fb1-982d-46bc-9c5f-c1339eaf32ea">
+      <name>РегистрСведенийГрафикиРаботыПоВидамВремени</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="2a185c16-8250-4a3c-91f2-7ddc0c3e1343">
+      <name>РегистрСведенийГрафикРаботыСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="1a166103-5b9a-41a1-8633-33082fb762bf">
+      <name>РегистрСведенийГрафикРаботыСотрудниковИнтервальный</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7ffffd95-2f85-435f-bbd4-7c04c3efa6fc">
+      <name>РегистрСведенийГрафикРаботыСотрудниковИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="63421868-8b5f-40d9-8697-99641b938992">
+      <name>РегистрСведенийДанныеДляПодбораСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="bf78ecbc-fa04-46d9-8186-648ac2b80b13">
+      <name>РегистрСведенийДанныеКадровыхИзмененийДляВоенкомата</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="56af14dd-71c4-4ed6-b234-f99a29e454e5">
+      <name>РегистрСведенийДанныеОбОплатеТрудаДляПодбораСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="75431b1e-38be-4b23-9c27-591ad064837b">
+      <name>РегистрСведенийДанныеОВремениДляРасчетаСреднегоОбщийКорректировка</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="b5dd8ede-48be-4751-bd82-3072480995e0">
+      <name>РегистрСведенийДанныеОВремениДляРасчетаСреднегоФСС</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="2e4fabef-425e-4bc7-b8f2-031ee3c9b6ee">
+      <name>РегистрСведенийДанныеОВремениДляРасчетаСреднегоФССИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="62ea2422-c33f-469a-9187-42fb02b77bbd">
+      <name>РегистрСведенийДанныеОтпусковКарточкиСотрудника</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="e0fda0c6-5970-4e00-b398-d0ec7dbc83fa">
+      <name>РегистрСведенийДанныеПроизводственногоКалендаряПомесячно</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="eaf9b16d-4093-44bc-a8e6-aa7db8d601d7">
+      <name>РегистрСведенийДанныеСверкиСВоеннымКомиссариатом</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7a6081fa-5e1b-477a-bb6b-037ac853e551">
+      <name>РегистрСведенийДанныеСверкиСДокументамиВоинскогоУчета</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="09ca4d98-1dd6-46cc-805d-2580c7029f4d">
+      <name>РегистрСведенийДанныеСостоянийСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="babd33be-bf7e-4018-961b-e71dbdaf4bd5">
+      <name>РегистрСведенийДанныеСостоянийСотрудниковИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="32054c5e-0bb0-4a64-bd64-47b1174c5658">
+      <name>РегистрСведенийДанныеСохраняемогоЗаработкаПриВзысканиях</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="b354883e-a2af-4e29-b2b3-c7ec8ce7be34">
+      <name>РегистрСведенийДатыВыплатыДоходов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="8601f720-65da-4e99-9364-c32dea506547">
+      <name>РегистрСведенийДистанционнаяРаботаСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="82738de2-b3a1-46df-80a6-d09a1c37dd22">
+      <name>РегистрСведенийДистанционнаяРаботаСотрудниковИнтервальный</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="28db83da-af1c-425f-9e59-19dcb84809e0">
+      <name>РегистрСведенийДистанционнаяРаботаСотрудниковИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="31bdfbca-ef5c-4135-925a-4fc4af0dcc4a">
+      <name>РегистрСведенийДокументыОплаченныеБезУдержанияНДФЛ</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="1693431a-0edd-4387-a78b-c39a46b9fa08">
+      <name>РегистрСведенийДокументыСреднегоЗаработка</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="6bb8c2c6-c57c-479f-b942-fdcbd18c3f3e">
+      <name>РегистрСведенийДолжностиПодключаемыеХарактеристики</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="1c2e0f28-cc0b-4614-be95-b689279b3518">
+      <name>РегистрСведенийЗависимостиНачисленийПоФПД</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="beedd7df-24dd-40b6-af92-7e3add35c4b0">
+      <name>РегистрСведенийЗанятостьПозицийШтатногоРасписания</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="5d747ebc-ea78-4696-9c44-fbd92b58b62a">
+      <name>РегистрСведенийЗанятостьПозицийШтатногоРасписанияИнтервальный</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="bdeee395-25c3-46f1-84ed-35479d607dd1">
+      <name>РегистрСведенийЗанятостьПозицийШтатногоРасписанияИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="16cfe6a6-e00a-41a0-8b74-751a595880c8">
+      <name>РегистрСведенийЗаписиОСтажеДоНачалаЭксплуатации</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="2e98678e-73c5-462b-9dd0-5eb53722078e">
+      <name>РегистрСведенийЗаработанныеПраваНаОтпуска</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="6a7c7ee3-72fc-4985-b7ea-4e9652fe2f2c">
+      <name>РегистрСведенийЗаявленияОВеденииТрудовыхКнижекИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="9ef1849b-34a5-46d1-a697-e11fcd057865">
+      <name>РегистрСведенийЗаявленияОВеденииТрудовыхКнижекПереданныеИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="42f64b5b-0b0e-487f-8a7d-500aacd44b29">
+      <name>РегистрСведенийЗнаниеЯзыковФизическихЛиц</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="fa3d3685-fae1-4eb2-b23c-cb5aa9c2a13c">
+      <name>РегистрСведенийЗначенияБазовыхТарифов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="e8b11c11-91ff-43de-b5bc-1fa215f94e0f">
+      <name>РегистрСведенийЗначенияПериодическихПоказателейРасчетаЗарплатыОрганизаций</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7ab77e93-2793-4f58-852c-2f588ac05ce4">
+      <name>РегистрСведенийЗначенияПериодическихПоказателейРасчетаЗарплатыПодразделений</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="a0cc3020-f34d-4dcb-b738-f1c6863a713e">
+      <name>РегистрСведенийЗначенияПериодическихПоказателейРасчетаЗарплатыСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7154c119-d5b5-4c1f-80a1-e3605d3fb60f">
+      <name>РегистрСведенийЗначенияПериодическихПоказателейРасчетаЗарплатыСотрудниковИнтервальный</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="3a392cb9-2b7e-4e18-b700-c882bfcfb036">
+      <name>РегистрСведенийЗначенияПериодическихПоказателейРасчетаЗарплатыСотрудниковИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="fe5bf3dd-ef6f-4d46-a1b3-c001bb1d4f36">
+      <name>РегистрСведенийЗначенияПоказателейДоплатыЗаРаботуВНочноеВечернееВремя</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="bddf3d81-737f-443d-9cd0-2fb937a5e58f">
+      <name>РегистрСведенийЗначенияПоказателейНачислений</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="3cff9b08-0410-4b24-8cf7-30f4613ecb05">
+      <name>РегистрСведенийЗначенияПоказателейУдержаний</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f7e608d2-8c3b-4451-83c0-09f277211496">
+      <name>РегистрСведенийЗначенияРазовыхПоказателейРасчетаЗарплатыОрганизаций</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="8ce9980e-76c4-4fc9-aac0-7f12fbf057b1">
+      <name>РегистрСведенийЗначенияРазовыхПоказателейРасчетаЗарплатыПодразделений</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="fc6c2f1c-dfd6-46b9-b398-b76c9da2aff4">
+      <name>РегистрСведенийЗначенияРазовыхПоказателейРасчетаЗарплатыСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="b842a43d-bd69-48dd-b5a1-7cf4bf49d139">
+      <name>РегистрСведенийЗначенияРазовыхПоказателейРасчетаЗарплатыСотрудниковИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="bfdcb786-082c-4044-ab95-29d397908278">
+      <name>РегистрСведенийЗначенияТарифов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="aba666c6-ac57-4cfe-a115-0c8c796d3a3e">
+      <name>РегистрСведенийИзменениеСведенийФизическихЛиц</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="ee7a6fbb-1489-45b7-a0f0-4ebdb3136cf8">
+      <name>РегистрСведенийИзмененияДанныхГрафикаКабинетСотрудника</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="d1883511-04fb-41c7-8324-16c6fac63e02">
+      <name>РегистрСведенийИзмененияПлановыхУдержанийДляСервисаКабинетСотрудника</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="2f193370-a107-4523-b3cf-bb4859975427">
+      <name>РегистрСведенийИсторияЕжегодныхОтпусковПоШтатномуРасписанию</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="0b9cbd23-f0a7-4240-be9b-78ce8f646439">
+      <name>РегистрСведенийИсторияИспользованияШтатногоРасписания</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="73f73e43-03fa-4425-8695-29dd4bfcb5c8">
+      <name>РегистрСведенийИсторияНачисленийПоШтатномуРасписанию</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="e4d3ed67-df25-4ac2-8a52-16fdb5e14914">
+      <name>РегистрСведенийИсторияПоказателейПоШтатномуРасписанию</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="09ee1400-a658-4e5f-b50d-90d6f13ac549">
+      <name>РегистрСведенийИсторияСпециальностейПоШтатномуРасписанию</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="8de43384-2ada-4a91-80a6-fc53ef279c18">
+      <name>РегистрСведенийИсходныеДанныеПерерасчетов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="cd7783c1-c9fc-4f85-b31c-2e47a6a06736">
+      <name>РегистрСведенийКадроваяИсторияСотрудниковИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7af1bad1-3253-4f06-bb77-679d59e444fa">
+      <name>РегистрСведенийКадровыеДанныеРедактированиеОрганизации</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="71431f8e-651b-4594-84f9-d5ba3d41525b">
+      <name>РегистрСведенийКадровыеДанныеРедактированиеФизическиеЛица</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="bc325252-bfaf-4803-b1af-40536ce48690">
+      <name>РегистрСведенийКатегорииДолжностейПолучателейСтимулирующихВыплатФСС</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="4e3e8e18-f999-4785-93bc-80ea2ff7cba5">
+      <name>РегистрСведенийКоэффициентИндексацииЗаработка</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c28f0912-3d03-4016-8336-8ba896b29498">
+      <name>РегистрСведенийКоэффициентИндексацииЗаработкаИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="fa91e6d0-59d0-46fe-84b2-4ac1ddcac41b">
+      <name>РегистрСведенийКоэффициентыРаспределенияСреднегоЗаработка</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="59f42935-96b9-45c0-85a7-1c90ad124bf7">
+      <name>РегистрСведенийМестаВыплатыЗарплатыОрганизаций</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7520f414-8134-49c1-90d8-7a8c5be3b542">
+      <name>РегистрСведенийМестаВыплатыЗарплатыПодразделений</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="05c87f78-415d-4bc8-b268-d0fc268abed8">
+      <name>РегистрСведенийМестаВыплатыЗарплатыСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="9f49c81c-dab5-4f3f-82db-57d031f259f2">
+      <name>РегистрСведенийМестоПозицииШтатногоРасписанияВСтруктуреПредприятия</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="8b082e4b-74b9-444d-9129-d58db7f397fd">
+      <name>РегистрСведенийНаградыФизическихЛиц</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="196120be-41f0-4e61-bccc-f808e2359fd6">
+      <name>РегистрСведенийНакопленныеСтажиФизическихЛиц</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="5c9118a4-2206-4dff-af3e-7149b151928a">
+      <name>РегистрСведенийНастройкиВзаиморасчетовПоПрочимДоходам</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="47db2dd8-546d-42e6-b42a-559761ba24b1">
+      <name>РегистрСведенийНастройкиВзаиморасчетовССотрудниками</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="06882dbd-2299-42ac-bcbd-a246897e1b52">
+      <name>РегистрСведенийНастройкиВоинскогоУчета</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="cec99a9e-f3cb-4c79-b2fc-ae8b43fdba30">
+      <name>РегистрСведенийНастройкиВыплатПоДоговорамОпеки</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="189f482d-311b-431c-81c9-bf3bb16ca886">
+      <name>РегистрСведенийНастройкиЗаймовСотрудникам</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="3f70f1f5-3560-4ff8-ab62-c701387d2a9f">
+      <name>РегистрСведенийНастройкиЗарплатаКадрыРасширенная</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="9cd50713-023e-44d9-a3bd-ff5253cc92b3">
+      <name>РегистрСведенийНастройкиЛьготСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f72678e5-065b-4263-b730-3e925f6b4786">
+      <name>РегистрСведенийНастройкиОрганизацийСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="56fa3853-dd7a-4f95-bff2-e28dfe180c4b">
+      <name>РегистрСведенийНастройкиОрганизацийФизическихЛиц</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="3c9be373-8e5d-472d-a26e-386028660d82">
+      <name>РегистрСведенийНастройкиОтраженияДокументовВУчетеСтраховыхВзносов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="47b05791-2d86-402f-8835-be686a2c9d45">
+      <name>РегистрСведенийНастройкиПодразделенийСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="6ab8607e-2e8e-423d-966d-93a40e1b672a">
+      <name>РегистрСведенийНастройкиПодразделенийФизическихЛиц</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="9e29d61d-61ef-4a60-b7f1-837610ae084b">
+      <name>РегистрСведенийНастройкиПолученияУведомленийОбЭЛН</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="35d459d6-77e5-4cae-8fef-a800ae1d257a">
+      <name>РегистрСведенийНастройкиРасчетаЗарплатыРасширенный</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c18c8230-0bca-4ee8-beb5-21529b9aa3e9">
+      <name>РегистрСведенийНастройкиРасчетаСреднегоЗаработка</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="8a419b66-e24f-484e-b24d-208ee1e7ba5c">
+      <name>РегистрСведенийНастройкиСтатистикиПерсонала</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="d92136c3-12a9-4e2f-bca6-8a83696a4938">
+      <name>РегистрСведенийНастройкиУчетаВремени</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="040adaef-02d8-4727-9c7f-3b1e5cccc634">
+      <name>РегистрСведенийНастройкиШтатногоРасписания</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="0bea33e4-1a2f-41af-a85d-640dcb7420da">
+      <name>РегистрСведенийНачальныеОстаткиОтпусков</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="5702d1bd-c0b5-4ed2-b7cb-079db32c19cc">
+      <name>РегистрСведенийНачисленияНеУчитываемыеПриРасчетеДоплатыЗаСовмещение</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="91d27461-6976-44a3-ac33-6e27fe2a3603">
+      <name>РегистрСведенийНачисленияПодключаемыеХарактеристики</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="e65c67bc-e4e9-4864-ab27-a5acd679cc5e">
+      <name>РегистрСведенийНачисленнаяЗарплатаПросмотрОрганизации</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="4e234ed0-af14-4a5d-b853-1f54eca6f927">
+      <name>РегистрСведенийНачисленнаяЗарплатаПросмотрФизическиеЛица</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="4a0da5eb-471d-4beb-bb7a-4b739557d990">
+      <name>РегистрСведенийНачисленнаяЗарплатаРедактированиеОрганизации</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="4cea5ab5-2bb3-4320-a792-1aa5fc985f91">
+      <name>РегистрСведенийНачисленнаяЗарплатаРедактированиеФизическиеЛица</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="6294c690-ab44-4063-9f0b-9c650551a225">
+      <name>РегистрСведенийНеобходимыеКорректировкиСтажаПФР</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f303a958-2183-49da-878b-857406d63d84">
+      <name>РегистрСведенийОграниченныеДокументы</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="64bc9842-a67f-455e-89fd-69bcc1d28bf4">
+      <name>РегистрСведенийОперативныеПоказателиДляВыявленияНачислений</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="8438dc12-43aa-4dea-a652-6b1d39513365">
+      <name>РегистрСведенийОперативныеПоказателиДляВыявленияУдержаний</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="81c3e457-4618-46b4-aa47-c9c73671ec39">
+      <name>РегистрСведенийОрганизацииСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="570c9bc0-a0a7-4753-a9ec-aa51a6be399e">
+      <name>РегистрСведенийОрганизацииСотрудниковУтраченные</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="cc8d0c04-23a4-4765-8897-cafc518a857a">
+      <name>РегистрСведенийОрганизацииФизическихЛиц</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="32760c7a-5d3e-4f62-8ee9-952f897e525f">
+      <name>РегистрСведенийОрганизацииФизическихЛицУтраченные</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="8243a8b0-f050-4b61-896e-df408d3aa555">
+      <name>РегистрСведенийОсновныеДанныеКонтрактаДоговораСотрудника</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="fde22083-5fc4-4771-8011-e71ac9cddc93">
+      <name>РегистрСведенийОсновныеДанныеКонтрактаДоговораСотрудникаИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7d69f830-468e-433c-96ad-4fa5aebd3bd3">
+      <name>РегистрСведенийОтражениеДокументовВУчетеСтраховыхВзносов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="e4bae5d7-0ef2-4878-bab9-864b9d1c21a0">
+      <name>РегистрСведенийОтсутствияСдвигающиеРабочийГод</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="b1628b88-bde8-403a-8f93-50a02e50ca5d">
+      <name>РегистрСведенийПараметрыЗарегистрированныхДанныхУчетаВремениСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="fbf59120-057d-47f8-ad18-b3bb0f865a0d">
+      <name>РегистрСведенийПараметрыИсчисленияПроцентаСевернойНадбавкиФизическихЛиц</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c5c50204-a4b0-42ce-8902-5efadd0e48bc">
+      <name>РегистрСведенийПараметрыПериодовСтажаПФРИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="8577454b-9ccc-478c-b19e-ef585b03df33">
+      <name>РегистрСведенийПерерасчетЗарплаты</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="9ac33183-97df-4ac3-a6eb-89efed2e47db">
+      <name>РегистрСведенийПерерасчетСреднегоЗаработка</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7f12b7d8-e0e4-45d2-85ec-b376f05f5d38">
+      <name>РегистрСведенийПерерасчетУдержаний</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="9930f5a0-c17f-4a8f-8597-34d1a34e5e16">
+      <name>РегистрСведенийПериодыБолезниУходаЗаДетьми</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="e6300e1b-ec4f-45a1-a304-d8d3fd41166e">
+      <name>РегистрСведенийПериодыОплатыНерабочихДней</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="a4360385-fb34-498f-b8b0-7aa2974251bf">
+      <name>РегистрСведенийПериодыОтпусков</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="d8092cca-e74e-416e-bccc-32a04bd3ea4a">
+      <name>РегистрСведенийПериодыОтпусковИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="dfa4d806-e7e2-4af0-9362-30a127cfe36c">
+      <name>РегистрСведенийПериодыРаботыСКоронавирусом</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="56af6b16-75f5-4078-bc7f-77c0cda3a544">
+      <name>РегистрСведенийПКУСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="648c6f56-4b0d-46f7-8d9f-8bc78f58cef5">
+      <name>РегистрСведенийПКУСотрудниковИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="e3ad7b8f-1aa5-4556-8a09-4c8fa2d93d54">
+      <name>РегистрСведенийПлановыеАвансыИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="ef94d037-a97d-4b58-9b36-e0d5497a4ef8">
+      <name>РегистрСведенийПлановыеЕжегодныеОтпуска</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="fa750793-edbd-4079-8eee-3bcfc2b94277">
+      <name>РегистрСведенийПлановыеНачисленияИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="4fe3d030-4078-4ec2-b374-022bd60b5320">
+      <name>РегистрСведенийПлановыеНачисленияПросмотрОрганизации</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="3111dae6-a428-41e6-8853-4e170af07b04">
+      <name>РегистрСведенийПлановыеНачисленияПросмотрФизическиеЛица</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="83f6a30b-2f06-4c5b-bc46-c5edfde11420">
+      <name>РегистрСведенийПлановыеНачисленияРедактированиеОрганизации</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c4d77759-521d-4822-a834-c2b9d797e64c">
+      <name>РегистрСведенийПлановыеНачисленияРедактированиеФизическиеЛица</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="4eba0926-4e09-4112-a9e8-13ff05ffc3d9">
+      <name>РегистрСведенийПлановыеУдержанияИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="4e6ed4af-e52c-451b-9b26-8c5862327f8b">
+      <name>РегистрСведенийПлановыйФОТ</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="8a9c9b51-6b9f-4a5e-9ec9-8578d5ed3d82">
+      <name>РегистрСведенийПлановыйФОТИтоги</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="d6d593e8-baa6-478d-8376-eeed418ba896">
+      <name>РегистрСведенийПодпискиНаУведомленияОбЭЛН</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="994f7513-513a-43e2-a458-f88314fbf5ac">
+      <name>РегистрСведенийПодразделенияОрганизацииРуководители</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="4bc57bfd-4544-4aab-9514-0c6dec5cfba6">
+      <name>РегистрСведенийПодразделенияСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="2b7d1746-64cc-421b-a05c-49f48e897220">
+      <name>РегистрСведенийПодразделенияСотрудниковУтраченные</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="6f56096c-efc3-47e5-817c-2517cd51ad1b">
+      <name>РегистрСведенийПодразделенияФизическихЛиц</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="21ae4bc6-3c35-40f1-bd63-0c1b0ac43d69">
+      <name>РегистрСведенийПодразделенияФизическихЛицУтраченные</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="d6a87177-03a7-401c-b4c9-2fd05d9a51b9">
+      <name>РегистрСведенийПодчиненностьПодразделенийОрганизаций</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="224e78f8-9aa2-430d-bfc6-12ca8ac142db">
+      <name>РегистрСведенийПодчиненностьСтруктурныхЕдиниц</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="239fd15c-80fa-4e60-a93a-21ec9ad2e9d1">
+      <name>РегистрСведенийПозицииРуководителейПодразделений</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="b11b9c84-55f1-4403-adbe-cdc0182207df">
+      <name>РегистрСведенийПоказателиСовокупнойТарифнойСтавкиСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="06d1d25e-7e60-46f6-aeee-a332369ad69d">
+      <name>РегистрСведенийПоложенныеВидыЕжегодныхОтпусков</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="b7e41dba-1305-453b-af42-e82c322ff9d3">
+      <name>РегистрСведенийПоложенныеВидыЕжегодныхОтпусковИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="026dbc4c-5a49-4e64-b6b6-92e0a1cebaf2">
+      <name>РегистрСведенийПолучателиУдержаний</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="443b0f0a-fae6-4bf3-9032-8f2b720c6d9d">
+      <name>РегистрСведенийПорядокВыплатыДокументов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="17d822ab-9992-4316-bd53-99567a5d1372">
+      <name>РегистрСведенийПорядокРасчетаСтоимостиЕдиницыВремениСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="53d2641f-88ef-4bd6-a394-ac52c7d21e9d">
+      <name>РегистрСведенийПорядокРасчетаСтоимостиЕдиницыВремениСотрудниковИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="42cf4fe0-8721-4e37-91df-73551dc52d2d">
+      <name>РегистрСведенийПотребностьВСпециалистахНаПериодМобилизации</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="495f3eae-32d1-4577-9782-ef4d8c270b89">
+      <name>РегистрСведенийПредварительныеПерерасчеты</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="013292a1-a6ff-4c20-8173-ca5f7343abcf">
+      <name>РегистрСведенийПредельныеСуммыУдержанийСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c0518803-0fe4-45d3-920e-3608c041f577">
+      <name>РегистрСведенийПредоставлениеСоциальныхВычетовУРаботодателя</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c3f0939d-4db7-41b2-8966-3313fef0d36a">
+      <name>РегистрСведенийПрименениеДополнительныхПериодическихПоказателейРасчетаЗарплатыСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="34c9023d-80ad-4e86-b8d4-f3841a7e4a61">
+      <name>РегистрСведенийПрименениеДополнительныхПериодическихПоказателейРасчетаЗарплатыСотрудниковИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="8e8a8936-99c8-42d9-95f6-6787a3ed334a">
+      <name>РегистрСведенийПрименениеПлановыхНачислений</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="3facea24-ea0f-4e66-a141-506f3b86aab2">
+      <name>РегистрСведенийПрименениеПлановыхНачисленийИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="6873979d-ae69-40bf-8f97-97752774e4ba">
+      <name>РегистрСведенийПрименениеСтандартныхВычетовПоНДФЛИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="708797bc-b12d-44ba-a3bb-41be320570ea">
+      <name>РегистрСведенийПрофессииФизическихЛиц</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="a1fe06f2-09c7-4b0a-84a7-418387cd9f65">
+      <name>РегистрСведенийПроцентыСевернойНадбавкиФизическихЛиц</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="62d169e0-7b52-4b59-a0a0-9e2cdc126d75">
+      <name>РегистрСведенийРабочиеМестаСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="d63e1acf-f1d3-42c6-9634-32d780124eb5">
+      <name>РегистрСведенийРабочиеМестаСотрудниковИнтервальный</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="4318347e-6fd3-4983-a65e-33e079ebba7e">
+      <name>РегистрСведенийРабочиеМестаСотрудниковИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c249e6d3-8aa8-41e4-8cd2-a631a88fd9ca">
+      <name>РегистрСведенийРабочиеМестаУдержаний</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="4efb9231-ed68-437e-889d-06d19ab8bf41">
+      <name>РегистрСведенийРазмерыГосударственныхПособий</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="04ca011d-eb25-4811-bd99-11def56bdad1">
+      <name>РегистрСведенийРазрядыКатегорииСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="fdc94bbb-1d85-42af-82bc-43a421ec0187">
+      <name>РегистрСведенийРазрядыКатегорииСотрудниковИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="e4f65e09-88a5-43ba-88f7-f4af9c93e594">
+      <name>РегистрСведенийРаспределениеПоТерриториямУсловиямТруда</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="ea738c4e-d98f-4c53-905f-00732b6e8ef4">
+      <name>РегистрСведенийРаспределениеРезультатовНачислений</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="10124b01-9a4a-44be-96e5-b132a9adbfd5">
+      <name>РегистрСведенийРасценкиРаботСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="663c4bb7-3571-4d68-831e-12c325f402fd">
+      <name>РегистрСведенийРеестрКадровыхПриказов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="762efb1d-3d78-490b-a8d6-9d7a85a6a1c3">
+      <name>РегистрСведенийРеестрКадровыхПриказовИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="20881576-8e10-43b6-852b-c6bb2b06cbbf">
+      <name>РегистрСведенийРеестрОтпусков</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="41fca965-c284-47b9-9936-ebac525d0b7c">
+      <name>РегистрСведенийРезультатыАттестацийСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="a6ce0d1b-3b71-4c04-9729-1acd7a560561">
+      <name>РегистрСведенийРолиСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="4bd37613-f60b-49b4-923a-972a5c00ba90">
+      <name>РегистрСведенийРолиФизическихЛиц</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c57038b5-803b-4d03-9020-7eab52a23f17">
+      <name>РегистрСведенийСведенияКонтрактаДоговораСотрудника</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="02943035-b7a2-4ea7-bf46-95d1edca788f">
+      <name>РегистрСведенийСведенияКонтрактаДоговораСотрудникаИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="9c82198e-f335-4be2-8dc8-a3d0a7a49a8f">
+      <name>РегистрСведенийСведенияОбАккредитацияхСпециалистов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="3ae99561-bfa1-4ac7-8740-4e3aaac5d9f8">
+      <name>РегистрСведенийСведенияОбОрганизацииДляМедРегистра</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="b932e92a-8f5e-4afa-8218-d888005f33e5">
+      <name>РегистрСведенийСведенияОбОтветственныхЛицах</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f38220de-f1c7-4b23-a6ea-b2372fcb5752">
+      <name>РегистрСведенийСведенияОВремениДляРасчетаСреднегоОбщий</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="4f8a2a9d-b384-4daf-a166-f6c82b0da724">
+      <name>РегистрСведенийСведенияОВремениДляРасчетаСреднегоФCC</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="4acccb54-702e-44a0-ba33-81b4158c2615">
+      <name>РегистрСведенийСведенияОЛьготахФизическихЛицПострадавшихВАварииЧАЭС</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c4f2956d-cbf5-4cea-9e45-a9ac24c27773">
+      <name>РегистрСведенийСведенияОНачисленияхДляРасчетаСреднегоЗаработкаОбщий</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="6cc04a6b-e534-4acc-bb29-78ee2e6cd34e">
+      <name>РегистрСведенийСведенияОНачисленияхДляРасчетаСреднегоЗаработкаФСС</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="15f46e40-8b73-4dea-80dd-15b67777dd52">
+      <name>РегистрСведенийСведенияОРежимахРаботыФормыСотрудникаРасширенный</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="8b2c4f71-b0ba-4250-a1cc-2f0c3740a16f">
+      <name>РегистрСведенийСвойстваДолжностейМедицинскихРаботников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="e4e48e13-c7ff-4d6d-bc24-df5894815f7b">
+      <name>РегистрСведенийСертификатыПоСпециальностиФизическихЛиц</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="b0e426f7-8a60-41d9-a508-4288bc61ad7b">
+      <name>РегистрСведенийСогласияНаУведомленияОбЭЛН</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="852d7eed-4f11-4f13-842c-e031dce700e3">
+      <name>РегистрСведенийСообщенияФССОбИзмененииСостоянийЭЛН</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="fd7c2161-c2f4-47b1-aa5a-c64edc904bc0">
+      <name>РегистрСведенийСоставГруппСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="b8d9d25b-111a-4db6-a491-85a20e35b455">
+      <name>РегистрСведенийСостоянияВБракеФизическихЛиц</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="dd2e6fa8-bb2d-401b-82b1-c15778868f98">
+      <name>РегистрСведенийСостоянияСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="a1ea8cb1-d90b-4242-9203-c4c015f860ed">
+      <name>РегистрСведенийСохраняемыйЗаработокПриВзысканиях</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c85d22cc-3291-4f54-b68b-fb7d45ed268b">
+      <name>РегистрСведенийСпециальностиФизическихЛиц</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="738c6b4d-bee3-4570-af2a-00356a05662e">
+      <name>РегистрСведенийСпособОтраженияДляЗаменыУстаревшейАналитикиВБухучете</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="29a43a2f-c668-426b-8501-21dd6afaec1e">
+      <name>РегистрСведенийСреднемесячныеНормыВремениГрафиковРаботыСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="ec63d1a7-268c-4af2-bf88-7cb23d3a3c13">
+      <name>РегистрСведенийСтавкаКомпенсацииЗаЗадержкуЗарплаты</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="6f85b634-f9c5-48ba-abfc-ca6a4eb1f028">
+      <name>РегистрСведенийСтавкаРефинансированияЦБ</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="350dc199-d86d-45b0-b4ef-f9319e59b18c">
+      <name>РегистрСведенийСтажиФизическихЛиц</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="a2b901cb-1c3b-4872-be91-da9ee4367e34">
+      <name>РегистрСведенийСтандартныеВычетыНаДетейНДФЛИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="2b2dc593-c8a0-48bc-bb7b-df429857721c">
+      <name>РегистрСведенийСтандартныеВычетыФизическихЛицНДФЛИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="741f5ca2-9600-4045-82bb-03e6a357717a">
+      <name>РегистрСведенийСтатьиФинансированияБазыСреднегоЗаработка</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="20873c26-19ab-4c02-9be1-b06b015d8c32">
+      <name>РегистрСведенийСтатьяФинансированияДляЗаменыУстаревшейАналитикиВБухучете</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="991c7a7c-57cf-4159-a07b-7f3d53acedad">
+      <name>РегистрСведенийСтрокиОтчетностиМониторингаРаботниковСоциальнойСферы</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="5f14df0f-853b-4b29-ac9e-b3cf29ec1f43">
+      <name>РегистрСведенийСтрокиОтчетностиРасходовИЧисленностиРаботниковГосударственныхОрганов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="76c56f6a-9112-478d-a750-8c75a4d7bc46">
+      <name>РегистрСведенийСтроковыеСведенияФизическихЛиц</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="11aae53d-5265-4d55-b152-8284d9f1a193">
+      <name>РегистрСведенийТерриторииОрганизацийПоКоронавирусу</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="69cd0ada-8935-4cf2-be55-29a9aa140009">
+      <name>РегистрСведенийТерриторииСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7ce7405c-9f7f-43bb-9f7f-917459b2a057">
+      <name>РегистрСведенийТерриторииСотрудниковИнтервальный</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="3344e2c2-03a0-4c3d-b5bd-34fbefdfb03c">
+      <name>РегистрСведенийТерриторииСотрудниковИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="3d3616ca-7ff0-45cd-bd66-586c6439f3e6">
+      <name>РегистрСведенийТраншиЗаймаСотруднику</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="9e3d613e-0049-491f-93ee-56154aaf3b73">
+      <name>РегистрСведенийТрудоваяДеятельностьФизическихЛиц</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="dc98baf8-f3d7-4643-a817-620d9bf566b2">
+      <name>РегистрСведенийУведомления</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7642b8cc-b536-4732-885f-5beffefa274b">
+      <name>РегистрСведенийУсловияВыплатПоДоговоруОпеки</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="47966154-dfa8-483c-bcec-4d63b243e783">
+      <name>РегистрСведенийУсловияДоговораЗаймаСотруднику</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="dafee569-c8ca-497f-b6c2-edffd219fc22">
+      <name>РегистрСведенийУсловияДоговораОпеки</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="6bd2f80d-5037-4f9a-8e4d-035383eda0f3">
+      <name>РегистрСведенийУсловияОплатыОтпускаПоУходуЗаРебенком</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="89bfee29-c0f7-45fa-b0fd-b0d0294633ca">
+      <name>РегистрСведенийУсловияОплатыОтпускаПоУходуЗаРебенкомИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="e17bd980-4b4f-4f8a-8c63-5a47a44e1b42">
+      <name>РегистрСведенийУченыеЗванияФизическихЛиц</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="15d9eea8-7984-4dfb-9253-00c09be204c0">
+      <name>РегистрСведенийУченыеСтепениФизическихЛиц</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="b356c737-587d-49b8-bc25-078129b8465c">
+      <name>РегистрСведенийУчетнаяПолитикаПоНДФЛРасширенный</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="5c533535-38b3-4dd7-bc1d-53fab2b8fe0c">
+      <name>РегистрСведенийФорма57ТРаздел2Сотрудники</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="443919d4-6652-45df-ae5b-357139c2d65f">
+      <name>РегистрСведенийФотографииФизическихЛиц</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="289d8dcc-0b15-44e3-a4d4-18adede893c2">
+      <name>РегистрСведенийХарактеристикиКадровыхСобытийПоМедРегистру</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f1af0945-ee63-4e40-b570-401fb96e28e6">
+      <name>РегистрСведенийХарактеристикиОбъектовПоМедРегистру</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f485b220-0db8-4240-95b2-3f65d0863daf">
+      <name>РегистрСведенийШтатноеРасписаниеПодключаемыеХарактеристики</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="60542707-a300-4038-a3e4-3ab03c77a5d2">
+      <name>РегистрНакопленияОтражениеВБухучетеВыплатаЗаСчетРезерва</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="ea0bb0a0-7987-4cfd-9698-60b2a05afd81">
+      <name>РегистрСведенийЗначенияПоказателейРасчетаРезервов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="e3a4a02b-2aad-4e06-b7e6-eb6da2be800b">
+      <name>РегистрСведенийНазначениеПоказателейРасчетаРезервов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="723ab349-5e90-4490-971d-bbd3f6f985b8">
+      <name>РегистрСведенийПриостановленияТрудовыхДоговоровКонтрактов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="13cce016-5ddb-4fac-93b1-83a39b72b5de">
+      <name>РегистрСведенийПриостановленияТрудовыхДоговоровКонтрактовИнтервальный</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="b0272e5d-b8e3-43c2-acc4-2640262ba6e8">
+      <name>РегистрСведенийИдентификаторыОбъектовДляФедеральныхМедрегистров</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="6857c44f-340a-4b7e-9dcc-9521c4cd3d77">
+      <name>РегистрСведенийИдентификаторыСертификатовДляФедеральныхМедрегистров</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="db6ee807-97d0-43bc-b64e-5c00637b7f52">
+      <name>РегистрСведенийХарактеристикиОбъектовДляФедеральныхМедрегистров</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="d0815a1a-197b-46da-bba5-32ef0eedf6ef">
+      <name>РегистрСведенийНастройкиВзаимодействияСФедеральнымиМедрегистрами</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="bb1255aa-72b4-4088-a9c4-2dbb5d8a3ed1">
+      <name>РегистрСведенийИдентификаторыЛичныхДелДляФедеральныхМедрегистров</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f133591f-b4d8-43c7-a87f-a691306e320f">
+      <name>РегистрСведенийСпискиОтзываСертификатов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="aaaad240-8b2e-443e-9faf-d8c1cd372a03">
+      <name>РегистрСведенийБухучетЗарплатыСотрудниковИнтервальный</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="611cb821-27b4-459c-a7fd-915d180eb411">
+      <name>РегистрСведенийБухучетЗарплатыСотрудниковИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="4d71f6d6-13d4-4463-8ec6-eb563b2e1b64">
+      <name>РегистрСведенийБухучетНачисленийСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c107e5a0-679e-4733-a984-11673af18add">
+      <name>РегистрСведенийБухучетНачисленийСотрудниковИнтервальный</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="2af8c0ac-5c45-46a4-a0c3-ae420153d2d2">
+      <name>РегистрСведенийБухучетНачисленийСотрудниковИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="b279f96a-0662-45d7-9534-f09eb05242b1">
+      <name>РегистрСведенийРаспределениеМестВыплатЗарплатыСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="637e8547-5796-41a3-bb41-e15cebbadf37">
+      <name>РегистрСведенийИсторияОтправкиСообщенийВ1СДокументооборот</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="4af4dd7a-2466-40ad-953c-5c6b5f3c20d5">
+      <name>РегистрСведенийКомментарииФайловДокументовКЭДО</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="60e33364-1c42-49b8-be84-85ec1ada23f9">
+      <name>РегистрСведенийКонтрольОтправкиФайловВ1СДокументооборот</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="ca707d68-28f4-481c-ba78-d60ff7199a55">
+      <name>РегистрСведенийОбъектыКОбновлениюПечатныхФорм</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="502fbbee-1d52-4b9c-abc3-714724345867">
+      <name>РегистрСведенийНастройкиУведомленийОбЭЛН</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="4dc626b4-5654-497f-8992-371c5fa970df">
+      <name>РегистрСведенийАдминистративнаяИерархия</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="a9410c08-252e-4455-8bbe-3a9439ef2957">
+      <name>РегистрСведенийИсторияАдминистративнойИерархии</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="efd5d923-3c89-444b-8147-dadc829c25b7">
+      <name>РегистрСведенийИсторияМуниципальнойИерархии</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="6da4a145-cc9c-4551-adbd-d49e92e755c5">
+      <name>РегистрСведенийМуниципальнаяИерархия</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="d20314fb-1017-4765-9f1e-7cb655094c73">
+      <name>РегистрСведенийСпециальныеУсловияЗанятостиДолжностей</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="be72136a-33a7-404d-8450-ec69a4e3f2d3">
+      <name>РегистрСведенийРезультатыСогласованияЗаявокСотрудников</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="4b7b094e-a6ed-4398-8f63-6ef451eec638">
+      <name>РегистрСведенийИдентификаторыКвалификацийДляФедеральныхМедрегистров</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="017130d4-020b-4a7c-997d-a29890b897f1">
+      <name>РегистрСведенийИдентификаторыНаградДляФедеральныхМедрегистров</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="0104d82e-d888-476f-a274-435b2941d8b6">
+      <name>РегистрСведенийНастройкиБухучета</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="8a1d048f-ff92-4d11-bb8a-7c3d96e04fd7">
+      <name>РегистрСведенийАрхивСообщенийОбменов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7c68530b-eddf-4e92-a9f7-d9ea1e522734">
+      <name>РегистрСведенийЗадачиОбменаДаннымиВнутренняяПубликация</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="821018e3-7f1f-47ff-9f06-be5a15a83c32">
+      <name>РегистрСведенийКонтурСинхронизации</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="98f395c6-2107-4fec-af1c-0425ddf1a0ef">
+      <name>РегистрСведенийНастройкиАрхиваСообщенийОбменов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="8a83e62e-65c8-4109-bed2-590c815e4fa2">
+      <name>РегистрСведенийОбъектыНезарегистрированныеПриЗацикливании</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="fb76fd6d-7dff-43b7-bfd6-2d1714d4eea9">
+      <name>РегистрСведенийСрокиХраненияПерсональныхДанных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="bb6cd5ec-0076-4142-b84c-e2c4f8727c80">
+      <name>РегистрСведенийСубъектыДляРасчетаСроковХранения</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="4ff198aa-4bb1-4d62-8d75-d3e8a256e996">
+      <name>РегистрСведенийУничтоженныеПерсональныеДанные</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="bb5d4a09-42f1-44fe-b787-f5e5f2d8fac6">
+      <name>РегистрСведенийИсключенияИзПравилПубликацииКабинетСотрудника</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c13b7265-9884-461d-8839-c8effd4294f5">
+      <name>РегистрСведенийЗастрахованныеЛицаСЭДО</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c15122c5-b8ef-4d70-a650-038d81b524eb">
+      <name>РегистрСведенийСНИЛСВходящихСообщенийСЭДО</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="b710e54a-8065-41c5-8820-3b7099ff8f6e">
+      <name>РегистрСведенийРегистрацииЗапросовСреднегоЗаработкаСЭДО</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="03bef6b5-d8b1-4f98-859f-0c276d9b6949">
+      <name>РегистрСведенийТекущиеРуководителиКабинетСотрудника</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="67cd3130-71cb-456d-8ced-cca614f28031">
+      <name>РегистрСведенийДокументыКЭДОКПересчетуСостояний</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="1e96a794-2158-4459-9754-e116815ef959">
+      <name>РегистрСведенийРезультатыПубликацииДокументовКЭДО</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="227e3005-87ee-463f-8e3c-dd68fbad25e9">
+      <name>РегистрСведенийСостоянияДокументовКЭДО</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="147990c4-3ca1-448b-a03a-f29412ebe20e">
+      <name>РегистрСведенийДанныеОчищаемойОбласти</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="be893b07-2c9f-4540-826e-b371445e044b">
+      <name>РегистрСведенийИсторияРассылкиОтчетов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7d3db914-bac3-405e-b1eb-b37a1d6b34ff">
+      <name>РегистрСведенийСертификатыПолучателейРассылкиОтчетов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="1df5e882-645c-4ed7-9d34-df16c8dc9a2c">
+      <name>РегистрСведенийСнимкиОтчетов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f285760c-a3d3-4615-834a-5994832ee593">
+      <name>РегистрСведенийСостоянияВыгрузкиЗагрузкиОбластейДанных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="e8d06b60-f161-49fc-a496-3c19b59bfb36">
+      <name>РегистрСведенийФиксацияОбработкиДанныхОбработчиками</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="033904ce-96a8-40b1-8a91-1bebfc45277b">
+      <name>РегистрСведенийЭлектронныеПодписиКЭДО</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="31064d30-cf33-4f5e-aed6-a0d61bd2829a">
+      <name>РегистрСведенийВладельцыОбъектов1СОтчетности</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="cf715335-94cb-4ec5-8426-7fd7a9c36709">
+      <name>РегистрСведенийПриглашенияПользователей1СОтчетности</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="0f6a7c45-2aed-407b-b165-82df6d64f63b">
+      <name>РегистрСведенийСвойстваОтветовНаТребованияФСС</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="109aa928-a31a-420f-940c-35122f6ef088">
+      <name>РегистрСведенийПользователиСЭДО</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="d0742bea-2035-41b2-9a2f-d0acd8f5cc0d">
+      <name>РегистрСведенийБухучетНачисленийСотрудниковРаспределение</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f9d61382-6cba-4e20-af06-3b41b9a7a2c0">
+      <name>РегистрСведенийЗапросыДляПовторнойОтправкиСЭДО</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="6ab7c78d-938d-4bac-a8b9-79e03834274d">
+      <name>РегистрСведенийБудущиеСобытияУправлениеПерсоналом</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="ee2a60aa-6b8f-4a90-9ae6-abec8cf001d4">
+      <name>РегистрСведенийВерсииИзмененийУправлениеПерсоналом</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="cb6e3dba-7650-4411-b047-202cd6aa14f8">
+      <name>РегистрСведенийВыгружаемыеОбъекты1СПерсонал</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="e000b388-cd8c-45e3-b7fd-2b21e66c9809">
+      <name>РегистрСведенийВыгружаемыеОбъектыКабинетСотрудника</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="e5a0dd92-c6c1-46ed-bc76-a6e433ec3fe7">
+      <name>РегистрСведенийВыгруженныеОбъектыУправлениеПерсоналом</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="2c227bf9-1550-44f0-a6ea-0cc67d57b88d">
+      <name>РегистрСведенийИзмененияДляОбмена1СПерсонал</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="9ef0927e-6a0d-4cfb-8186-a9aca4813f38">
+      <name>РегистрСведенийИзмененияДляОбменаКабинетСотрудника</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c677ab72-4544-4243-80c0-9a7f1d9e2aa0">
+      <name>РегистрСведенийНастройкиИнтеграцииУправлениеПерсоналом</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="ea43160f-4229-4abb-99f0-6ca83e1ed8a7">
+      <name>РегистрСведенийНастройкиПодключения1СПерсонал</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="78114a68-bd0b-4d54-828f-6f3c1f884ee5">
+      <name>РегистрСведенийНеобработанныеОбъектыУправлениеПерсоналом</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="42209760-95bb-4047-9878-e1f81226cbb4">
+      <name>РегистрСведенийОшибкиЗаполненияОбъектовУправлениеПерсоналом</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="2dd493ea-723f-41e9-bbfc-2c52737e3594">
+      <name>РегистрСведенийПравилаВыгрузкиУправлениеПерсоналом</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="d7ffff6a-e2e6-4e33-ba70-e22441258480">
+      <name>РегистрСведенийПубличныеИдентификаторыОбъектовУправлениеПерсоналом</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="48d1fde7-a4e2-4fcd-a3bc-e14b702aff0c">
+      <name>РегистрСведенийРазмерыПорцийОбменаУправлениеПерсоналом</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="8ae28ff1-f270-4e34-809b-66087a142b69">
+      <name>РегистрСведенийКоэффициентыПовышенияЗаработкаУчитываемыеПриИндексации</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f9570b32-e52e-46c0-857b-a4c023cecd82">
+      <name>РегистрСведенийКоэффициентыПовышенияЗаработкаУчитываемыеПриИндексацииИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="a488bd62-6004-47e2-b072-45e6ee9ebb6a">
+      <name>РегистрСведенийНезагруженныеОбъектыУправлениеПерсоналом</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="8da9b186-f330-4f45-8c27-a1709f72e63b">
+      <name>РегистрСведенийСобытияОбменаУправлениеПерсоналом</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="95e12b46-b1c3-48ec-a318-3dfec3f1464b">
+      <name>РегистрСведенийОбщиеСправочникиШаблоновОтчетовСтатистики</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c8bfea9c-1bf5-44a0-9878-82be5953822d">
+      <name>РегистрСведенийСправочникиШаблоновОтчетовСтатистики</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="fe58550c-7f47-44ff-8a2b-89bb2e274978">
+      <name>РегистрСведенийКлассификаторыМЧД</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="a7fa6fdb-a6de-4aea-81fd-73bbc9b573ae">
+      <name>РегистрСведенийМашиночитаемыеДоверенностиПредставителиИДоверители</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="a223aef4-222c-4031-9687-8c877383ce74">
+      <name>РегистрСведенийМашиночитаемыеДоверенностиСтатусы</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="ce12f274-783d-4351-9d27-2337acd58384">
+      <name>РегистрСведенийНастройкиПолномочийМЧД</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f1da9409-0433-4480-a987-00e702d9dc3d">
+      <name>РегистрСведенийЭлектронныеПодписиМЧД</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="d39e1a7e-1303-46a7-9313-7a4f13256c44">
+      <name>РегистрНакопленияУдержанияПоСотрудникамАвансом</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="ac245fa3-3ee6-4a3a-bef3-a4db1b572ad9">
+      <name>РегистрСведенийСостояниеАрхивированияФайловДОСКонтролирующимиОрганами</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="76bb60b8-0135-45cd-aa22-0086f786fb9f">
+      <name>РегистрСведенийОказываемыеМедицинскиеУслуги</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="1328cbf0-f303-4485-8f20-c11602cbad15">
+      <name>РегистрСведенийСреднийЗаработокОбщийСЭДО</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="d2a070dc-2516-42aa-a773-fbcdbd6ea47b">
+      <name>РегистрСведенийСреднийЗаработокСтрахователейСЭДО</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="815347a0-94b2-450b-9fc1-84797747fd45">
+      <name>РегистрСведенийИспользованиеРегистрацийВОрганеСтатистики</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="911295ff-4bd1-450f-a7b9-bf22ee5df9ac">
+      <name>РегистрСведенийРедактируемыеРеквизитыВидаВычетаНДФЛ</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="acfca118-8ec0-40b6-98c9-12bdcc73d2ef">
+      <name>РегистрНакопленияДанныеДляРасчетаСреднегоЗаработкаПоНачислениям</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="adbaa3ff-333c-4ffd-9757-5d92bac1da6e">
+      <name>РегистрСведенийИдентификаторыЗаписейЗаработнойПлатыДляФедеральныхМедрегистров</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="d0553958-c4c4-4519-8d9e-d71eae6b3365">
+      <name>РегистрСведенийБухучетДоговоровГПХ</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="f3d1acd8-8225-4e8d-9f14-5de3dcdd243b">
+      <name>РегистрСведенийВерсииРегламентированныхОтчетов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="87b6383b-bca8-409e-b8ad-36bc5f07f287">
+      <name>РегистрСведенийВидыПриложенийОбластейДанных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="be4b0456-822a-4427-b667-1cad51dca2fb">
+      <name>РегистрСведенийВыгрузкаЗагрузкаОбъектовМетаданных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="d7d680d3-ef4b-47a5-a9bf-f44edf57ac9b">
+      <name>РегистрСведенийИерархияГруппПользователей</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="33ec2481-0af6-428c-9d55-d1543bb5f10a">
+      <name>РегистрСведенийКлассификаторФИО</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="1bc457d9-9a7a-4d1a-837e-6b925bcfe697">
+      <name>РегистрСведенийНастройкиНовостейОбластиДанных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7b03b286-c6a9-40f3-9a66-6ecd36c80d88">
+      <name>РегистрСведенийОперацииРегламентныхЗаданий</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="6d683b01-d8d1-41fa-8a34-541a8ba4d0cd">
+      <name>РегистрСведенийОперацииРегламентныхЗаданийОбластейДанных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="d901c6f4-c569-47c3-9e2c-da09a43b61b8">
+      <name>РегистрСведенийРасширенияИзменяющиеСтруктуруДанныхОжидаемыеПользователем</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="223a4b43-8f7f-4d93-8839-2baac3902499">
+      <name>РегистрСведенийСвойстваРасширений</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7fe17040-bb3a-4029-bab0-b11d924b9560">
+      <name>РегистрСведенийУведомленияМонитораПортала</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="b4998f16-9cb9-4c50-bbe0-8e69b4b2de4b">
+      <name>РегистрСведенийХранилищеФайлов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="63a269f2-c32c-4594-81fa-e54ee5f837cf">
+      <name>РегистрСведенийЧастиВыгрузкиЗагрузкиОбластейДанных</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="b458e980-96e0-46d4-a595-6626c9057205">
+      <name>РегистрСведенийОплаченныеДоговорыИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="3ba784be-1aeb-4281-b133-c251977c35d6">
+      <name>РегистрСведенийПериодыДействияДоговоровГражданскоПравовогоХарактераИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="1c0ff773-b83e-4e73-ad25-83175cee86bf">
+      <name>РегистрСведенийПлановыеНачисленияПоДоговорамИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="ab716392-29e7-4b01-a60d-bad0759ba5fd">
+      <name>РегистрСведенийУсловияДоговораГПХИспр</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="588ede85-03c9-4c87-9f6b-f6a8327723dc">
+      <name>РегистрСведенийРегистрацииЗаявленийОВозмещенииВыплатРодителямДетейИнвалидов</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="0229d982-20ff-4458-b47e-76381a005396">
+      <name>РегистрСведенийРегистрацииЗапросовСтатусовВыплатыПособий</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="0f119ccf-1006-469d-b823-79039a208c17">
+      <name>РегистрНакопленияДанныеДляРасчетаСреднегоЗаработкаФССПоНачислениям</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+  </predefined>
+  <predefinedDataUpdate>DontAutoUpdate</predefinedDataUpdate>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.ИдентификаторыОбъектовМетаданных.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.ИдентификаторыОбъектовМетаданных.Form.ФормаСписка</defaultListForm>
+  <defaultChoiceForm>Catalog.ИдентификаторыОбъектовМетаданных.Form.ФормаСписка</defaultChoiceForm>
+  <attributes uuid="782a8801-06ca-4d63-bf8b-63d2320766d8">
+    <name>ПорядокКоллекции</name>
+    <synonym>
+      <key>ru</key>
+      <value>Порядок коллекции</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>2</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Порядок коллекции объекта метаданных,
+используемый для сортировки в отчетах,
+например, коллекция &quot;Справочники&quot;
+перед коллекцией &quot;Документы&quot;</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <indexing>IndexWithAdditionalOrder</indexing>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="93a73123-d98c-4286-9269-7bfcedd115e8">
+    <name>Имя</name>
+    <synonym>
+      <key>ru</key>
+      <value>Имя</value>
+    </synonym>
+    <comment>Например, &quot;ОбъектыАдресацииЗадач&quot;</comment>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>255</length>
+      </stringQualifiers>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Имя объекта метаданных</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="c5985c02-1824-4ce9-b415-1621dd2ee864">
+    <name>Синоним</name>
+    <synonym>
+      <key>ru</key>
+      <value>Синоним</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>255</length>
+      </stringQualifiers>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Синоним объекта метаданных,
+например, &quot;Объекты адресации задач&quot;</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="993ce747-cdc9-445f-ad7d-daf53cd5f7e9">
+    <name>ПолноеИмя</name>
+    <synonym>
+      <key>ru</key>
+      <value>Полное имя</value>
+    </synonym>
+    <comment>Например, &quot;ПланВидовХарактеристик.ОбъектыАдресацииЗадач&quot;</comment>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>430</length>
+      </stringQualifiers>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Полное имя объекта метаданных</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <indexing>Index</indexing>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="e819aaf6-3dfb-492a-8a4a-50a7c6854790">
+    <name>ПолныйСиноним</name>
+    <synonym>
+      <key>ru</key>
+      <value>Полный синоним</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>430</length>
+      </stringQualifiers>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Полный синоним объекта метаданных,
+например, &quot;Планы видов характеристик. Объекты адресации задач&quot;</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="62b95ba1-f213-42fb-90f3-a03e8094bc9e">
+    <name>БезДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Без данных</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Объект метаданных не имеет таблиц данных</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="619b534d-5605-40d3-9b8c-4443a21d7795">
+    <name>ЗначениеПустойСсылки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Значение пустой ссылки</value>
+    </synonym>
+    <comment>АПК:1330 - №728.2.1 Допустимо использование универсального ссылочного типа, так как это универсальный механизм и мало данных</comment>
+    <type>
+      <types>ExchangePlanRef</types>
+      <types>BusinessProcessRef</types>
+      <types>DocumentRef</types>
+      <types>ChartOfCalculationTypesRef</types>
+      <types>TaskRef</types>
+      <types>ChartOfCharacteristicTypesRef</types>
+      <types>ChartOfAccountsRef</types>
+      <types>CatalogRef</types>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Для ссылочных типов объектов метаданных 
+содержит пустую ссылку своего типа,
+для остальных - Неопределено
+(в форме показано представление
+типа значения пустой ссылки)</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="a010bbf4-d547-4576-9797-28e3096ffed3">
+    <name>КлючОбъектаМетаданных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ключ объекта метаданных</value>
+    </synonym>
+    <type>
+      <types>ValueStorage</types>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Хранилище ключа по которому определяется объект метаданных без использования полного имени</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="a44c3eb2-1054-41ca-82e8-fc35336e7009">
+    <name>НоваяСсылка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Новая ссылка</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ИдентификаторыОбъектовМетаданных</types>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Используется при обработке дублей идентификаторов подчиненного узла распределенной информационной базы.</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="01f67911-4ca7-4668-b970-62c299b98e56">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <comment>АПК:149 - #std702,1 Поле Ссылка используется вместо поля Наименование для динамического представления на разных языках</comment>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="20c89c94-f77f-4e14-8c97-2a70c1419ce3">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

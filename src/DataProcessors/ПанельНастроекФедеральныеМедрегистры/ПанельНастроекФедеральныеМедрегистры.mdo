@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9fc3be1e-51d1-4098-8275-aae8468a1c4d">
+  <producedTypes>
+    <objectType typeId="ca201abe-f1cf-4049-af7e-7c3f52d4b7c2" valueTypeId="608a34c5-9663-44c1-bf06-146b927e9ea8"/>
+    <managerType typeId="86225194-1865-4b98-9259-5139c98c6729" valueTypeId="61dbd562-6cc8-4ff7-9ace-84e87ac3fdae"/>
+  </producedTypes>
+  <name>ПанельНастроекФедеральныеМедрегистры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Настройки медицинской организации</value>
+  </synonym>
+  <defaultForm>DataProcessor.ПанельНастроекФедеральныеМедрегистры.Form.Форма</defaultForm>
+  <forms uuid="c4d16729-e5eb-4e82-862e-e2b5e11428a9">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <commands uuid="32077148-7028-4745-91bf-53fad7d6267d">
+    <name>ФедеральныйРегистрМедработников</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки медицинской организации</value>
+    </synonym>
+    <group>NavigationPanelImportant</group>
+    <commandParameterType/>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:DataProcessor>
